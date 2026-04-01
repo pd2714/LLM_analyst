@@ -1,0 +1,73 @@
+tables:
+  researchers:
+    description: Master data for individual researchers in the synthetic publication ecosystem.
+    primary_key: researcher_id
+    columns:
+      researcher_id: Integer surrogate key for a researcher.
+      full_name: Full display name used in paper authorship.
+      institution: Primary institution at the time of dataset generation.
+      country: Country associated with the institution.
+      primary_field: Main research field for the researcher.
+      career_start_year: Approximate first year of independent scholarly activity.
+  venues:
+    description: Journals, conferences, and workshops where papers are published.
+    primary_key: venue_id
+    columns:
+      venue_id: Integer surrogate key for the venue.
+      venue_name: Canonical name of the publication venue.
+      venue_type: Venue class such as journal, conference, or workshop.
+      publisher: Organization or society associated with the venue.
+      field: Primary field served by the venue.
+  papers:
+    description: Research publications with venue, year, topic, and citation metadata.
+    primary_key: paper_id
+    foreign_keys:
+      venue_id: venues.venue_id
+    columns:
+      paper_id: Integer surrogate key for the paper.
+      title: Paper title.
+      publication_year: Publication year between 2010 and 2025.
+      venue_id: Venue foreign key.
+      paper_type: Research article, conference paper, review, or letter.
+      citation_count: Synthetic total citations measured at snapshot time.
+      doi: Synthetic DOI-style identifier.
+      abstract: Synthetic abstract text for the publication.
+      topic_main: Main topic label for the paper.
+  paper_authors:
+    description: Many-to-many bridge between papers and researchers with authorship order.
+    primary_key:
+      - paper_id
+      - researcher_id
+    foreign_keys:
+      paper_id: papers.paper_id
+      researcher_id: researchers.researcher_id
+    columns:
+      paper_id: Paper foreign key.
+      researcher_id: Researcher foreign key.
+      author_position: Author order starting at 1.
+      is_corresponding: Whether the author is flagged as corresponding author.
+  topics:
+    description: Controlled vocabulary of research topics.
+    primary_key: topic_id
+    columns:
+      topic_id: Integer surrogate key for the topic.
+      topic_name: Human-readable topic name.
+      topic_category: Broader category grouping such as quantum, materials, or methods.
+  paper_topics:
+    description: Many-to-many mapping from papers to topics with a relevance score.
+    primary_key:
+      - paper_id
+      - topic_id
+    foreign_keys:
+      paper_id: papers.paper_id
+      topic_id: topics.topic_id
+    columns:
+      paper_id: Paper foreign key.
+      topic_id: Topic foreign key.
+      relevance_score: Float score between 0 and 1 for topic relevance.
+relationships:
+  - researchers -> paper_authors via researcher_id
+  - papers -> paper_authors via paper_id
+  - venues -> papers via venue_id
+  - papers -> paper_topics via paper_id
+  - topics -> paper_topics via topic_id

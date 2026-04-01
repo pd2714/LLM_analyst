@@ -1,0 +1,254 @@
+[
+  {
+    "id": "q001",
+    "question": "How many papers are in the database?",
+    "gold_sql": "SELECT COUNT(*) AS paper_count FROM papers",
+    "category": "descriptive",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q002",
+    "question": "How many researchers are represented?",
+    "gold_sql": "SELECT COUNT(*) AS researcher_count FROM researchers",
+    "category": "descriptive",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q003",
+    "question": "Show the number of papers published each year from 2018 onward.",
+    "gold_sql": "SELECT publication_year, COUNT(*) AS paper_count FROM papers WHERE publication_year >= 2018 GROUP BY publication_year ORDER BY publication_year",
+    "category": "descriptive",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q004",
+    "question": "Break down the papers by paper type.",
+    "gold_sql": "SELECT paper_type, COUNT(*) AS paper_count FROM papers GROUP BY paper_type ORDER BY paper_count DESC, paper_type",
+    "category": "descriptive",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q005",
+    "question": "Which countries have the most researchers?",
+    "gold_sql": "SELECT country, COUNT(*) AS researcher_count FROM researchers GROUP BY country ORDER BY researcher_count DESC, country LIMIT 10",
+    "category": "descriptive",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q006",
+    "question": "How many venues are there of each venue type?",
+    "gold_sql": "SELECT venue_type, COUNT(*) AS venue_count FROM venues GROUP BY venue_type ORDER BY venue_count DESC, venue_type",
+    "category": "descriptive",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q007",
+    "question": "Who are the 10 most prolific researchers overall?",
+    "gold_sql": "SELECT r.full_name, COUNT(DISTINCT pa.paper_id) AS paper_count FROM researchers r JOIN paper_authors pa ON r.researcher_id = pa.researcher_id GROUP BY r.full_name ORDER BY paper_count DESC, r.full_name LIMIT 10",
+    "category": "author analytics",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q008",
+    "question": "Who are the most prolific researchers in quantum computing papers?",
+    "gold_sql": "SELECT r.full_name, COUNT(DISTINCT p.paper_id) AS paper_count FROM researchers r JOIN paper_authors pa ON r.researcher_id = pa.researcher_id JOIN papers p ON p.paper_id = pa.paper_id WHERE p.topic_main = 'quantum computing' GROUP BY r.full_name ORDER BY paper_count DESC, r.full_name LIMIT 10",
+    "category": "author analytics",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q009",
+    "question": "Which researchers have the most corresponding-author papers?",
+    "gold_sql": "SELECT r.full_name, COUNT(DISTINCT pa.paper_id) AS corresponding_papers FROM researchers r JOIN paper_authors pa ON r.researcher_id = pa.researcher_id WHERE pa.is_corresponding = TRUE GROUP BY r.full_name ORDER BY corresponding_papers DESC, r.full_name LIMIT 10",
+    "category": "author analytics",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q010",
+    "question": "Which institutions produced the most machine learning for science papers?",
+    "gold_sql": "SELECT r.institution, COUNT(DISTINCT p.paper_id) AS paper_count FROM researchers r JOIN paper_authors pa ON r.researcher_id = pa.researcher_id JOIN papers p ON p.paper_id = pa.paper_id WHERE p.topic_main = 'machine learning for science' GROUP BY r.institution ORDER BY paper_count DESC, r.institution LIMIT 10",
+    "category": "author analytics",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q011",
+    "question": "What is the average career start year by country?",
+    "gold_sql": "SELECT country, ROUND(AVG(career_start_year), 2) AS average_career_start_year FROM researchers GROUP BY country ORDER BY average_career_start_year ASC, country",
+    "category": "author analytics",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q012",
+    "question": "Which researchers have published in at least three different venue types?",
+    "gold_sql": "SELECT r.full_name, COUNT(DISTINCT v.venue_type) AS venue_type_count FROM researchers r JOIN paper_authors pa ON r.researcher_id = pa.researcher_id JOIN papers p ON p.paper_id = pa.paper_id JOIN venues v ON v.venue_id = p.venue_id GROUP BY r.full_name HAVING COUNT(DISTINCT v.venue_type) >= 3 ORDER BY venue_type_count DESC, r.full_name LIMIT 20",
+    "category": "author analytics",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q013",
+    "question": "Which venues published the most papers since 2020?",
+    "gold_sql": "SELECT v.venue_name, COUNT(*) AS paper_count FROM papers p JOIN venues v ON v.venue_id = p.venue_id WHERE p.publication_year >= 2020 GROUP BY v.venue_name ORDER BY paper_count DESC, v.venue_name LIMIT 10",
+    "category": "venue analytics",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q014",
+    "question": "What is the average citation count by venue type?",
+    "gold_sql": "SELECT v.venue_type, ROUND(AVG(p.citation_count), 2) AS average_citations FROM papers p JOIN venues v ON v.venue_id = p.venue_id GROUP BY v.venue_type ORDER BY average_citations DESC, v.venue_type",
+    "category": "venue analytics",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q015",
+    "question": "Which venues in quantum materials have the highest average citations among venues with at least 40 papers?",
+    "gold_sql": "SELECT v.venue_name, ROUND(AVG(p.citation_count), 2) AS average_citations, COUNT(*) AS paper_count FROM papers p JOIN venues v ON v.venue_id = p.venue_id WHERE v.field = 'quantum materials' GROUP BY v.venue_name HAVING COUNT(*) >= 40 ORDER BY average_citations DESC, v.venue_name LIMIT 10",
+    "category": "venue analytics",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q016",
+    "question": "Which conference venues have the most quantum computing papers?",
+    "gold_sql": "SELECT v.venue_name, COUNT(*) AS paper_count FROM papers p JOIN venues v ON v.venue_id = p.venue_id WHERE v.venue_type = 'conference' AND p.topic_main = 'quantum computing' GROUP BY v.venue_name ORDER BY paper_count DESC, v.venue_name LIMIT 10",
+    "category": "venue analytics",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q017",
+    "question": "Which publishers have produced the most papers?",
+    "gold_sql": "SELECT v.publisher, COUNT(*) AS paper_count FROM papers p JOIN venues v ON v.venue_id = p.venue_id GROUP BY v.publisher ORDER BY paper_count DESC, v.publisher",
+    "category": "venue analytics",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q018",
+    "question": "For each venue field, how many venues are there?",
+    "gold_sql": "SELECT field, COUNT(*) AS venue_count FROM venues GROUP BY field ORDER BY venue_count DESC, field",
+    "category": "venue analytics",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q019",
+    "question": "How has machine learning for science output changed over time?",
+    "gold_sql": "SELECT publication_year, COUNT(*) AS paper_count FROM papers WHERE topic_main = 'machine learning for science' GROUP BY publication_year ORDER BY publication_year",
+    "category": "topic trends",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q020",
+    "question": "Show the yearly number of twisted bilayer graphene papers since 2016.",
+    "gold_sql": "SELECT publication_year, COUNT(*) AS paper_count FROM papers WHERE topic_main = 'twisted bilayer graphene' AND publication_year >= 2016 GROUP BY publication_year ORDER BY publication_year",
+    "category": "topic trends",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q021",
+    "question": "What are the most common tagged topics overall?",
+    "gold_sql": "SELECT t.topic_name, COUNT(DISTINCT pt.paper_id) AS paper_count FROM paper_topics pt JOIN topics t ON t.topic_id = pt.topic_id GROUP BY t.topic_name ORDER BY paper_count DESC, t.topic_name LIMIT 10",
+    "category": "topic trends",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q022",
+    "question": "Which tagged topics grew the most after 2020?",
+    "gold_sql": "SELECT t.topic_name, COUNT(DISTINCT pt.paper_id) AS paper_count FROM paper_topics pt JOIN topics t ON t.topic_id = pt.topic_id JOIN papers p ON p.paper_id = pt.paper_id WHERE p.publication_year >= 2020 GROUP BY t.topic_name ORDER BY paper_count DESC, t.topic_name LIMIT 10",
+    "category": "topic trends",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q023",
+    "question": "Show quantum computing output by year after 2015.",
+    "gold_sql": "SELECT publication_year, COUNT(*) AS paper_count FROM papers WHERE topic_main = 'quantum computing' AND publication_year >= 2015 GROUP BY publication_year ORDER BY publication_year",
+    "category": "topic trends",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q024",
+    "question": "How many papers are associated with each topic category?",
+    "gold_sql": "SELECT t.topic_category, COUNT(DISTINCT pt.paper_id) AS paper_count FROM paper_topics pt JOIN topics t ON t.topic_id = pt.topic_id GROUP BY t.topic_category ORDER BY paper_count DESC, t.topic_category",
+    "category": "topic trends",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q025",
+    "question": "Which countries contribute to the most topological materials papers?",
+    "gold_sql": "SELECT r.country, COUNT(DISTINCT p.paper_id) AS paper_count FROM researchers r JOIN paper_authors pa ON r.researcher_id = pa.researcher_id JOIN papers p ON p.paper_id = pa.paper_id WHERE p.topic_main = 'topological materials' GROUP BY r.country ORDER BY paper_count DESC, r.country LIMIT 10",
+    "category": "topic trends",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q026",
+    "question": "What is the average citation count for machine learning for science papers by year since 2020?",
+    "gold_sql": "SELECT publication_year, ROUND(AVG(citation_count), 2) AS average_citations FROM papers WHERE topic_main = 'machine learning for science' AND publication_year >= 2020 GROUP BY publication_year ORDER BY publication_year",
+    "category": "citation analytics",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q027",
+    "question": "What are the 10 most cited papers in the whole database?",
+    "gold_sql": "SELECT title, citation_count FROM papers ORDER BY citation_count DESC, title LIMIT 10",
+    "category": "citation analytics",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q028",
+    "question": "What is the maximum citation count by publication year?",
+    "gold_sql": "SELECT publication_year, MAX(citation_count) AS max_citations FROM papers GROUP BY publication_year ORDER BY publication_year",
+    "category": "citation analytics",
+    "difficulty": "easy"
+  },
+  {
+    "id": "q029",
+    "question": "Which main topics have the highest average citations among topics with at least 50 papers?",
+    "gold_sql": "SELECT topic_main, ROUND(AVG(citation_count), 2) AS average_citations, COUNT(*) AS paper_count FROM papers GROUP BY topic_main HAVING COUNT(*) >= 50 ORDER BY average_citations DESC, topic_main LIMIT 10",
+    "category": "citation analytics",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q030",
+    "question": "How many total citations has each publisher accumulated?",
+    "gold_sql": "SELECT v.publisher, SUM(p.citation_count) AS total_citations FROM papers p JOIN venues v ON v.venue_id = p.venue_id GROUP BY v.publisher ORDER BY total_citations DESC, v.publisher",
+    "category": "citation analytics",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q031",
+    "question": "How many multi-author papers were published each year?",
+    "gold_sql": "WITH author_counts AS (SELECT paper_id, COUNT(*) AS author_count FROM paper_authors GROUP BY paper_id) SELECT p.publication_year, COUNT(*) AS multi_author_paper_count FROM papers p JOIN author_counts ac ON ac.paper_id = p.paper_id WHERE ac.author_count > 1 GROUP BY p.publication_year ORDER BY p.publication_year",
+    "category": "collaboration analytics",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q032",
+    "question": "What is the average number of authors per paper by year?",
+    "gold_sql": "WITH author_counts AS (SELECT paper_id, COUNT(*) AS author_count FROM paper_authors GROUP BY paper_id) SELECT p.publication_year, ROUND(AVG(ac.author_count), 2) AS average_authors_per_paper FROM papers p JOIN author_counts ac ON ac.paper_id = p.paper_id GROUP BY p.publication_year ORDER BY p.publication_year",
+    "category": "collaboration analytics",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q033",
+    "question": "How many papers include authors from more than one country?",
+    "gold_sql": "WITH paper_country_counts AS (SELECT pa.paper_id, COUNT(DISTINCT r.country) AS country_count FROM paper_authors pa JOIN researchers r ON r.researcher_id = pa.researcher_id GROUP BY pa.paper_id) SELECT COUNT(*) AS cross_country_paper_count FROM paper_country_counts WHERE country_count > 1",
+    "category": "collaboration analytics",
+    "difficulty": "medium"
+  },
+  {
+    "id": "q034",
+    "question": "Which country pairs collaborate the most on papers?",
+    "gold_sql": "WITH paper_countries AS (SELECT DISTINCT pa.paper_id, r.country FROM paper_authors pa JOIN researchers r ON r.researcher_id = pa.researcher_id), country_pairs AS (SELECT a.paper_id, LEAST(a.country, b.country) AS country_1, GREATEST(a.country, b.country) AS country_2 FROM paper_countries a JOIN paper_countries b ON a.paper_id = b.paper_id AND a.country < b.country) SELECT country_1, country_2, COUNT(DISTINCT paper_id) AS collaboration_paper_count FROM country_pairs GROUP BY country_1, country_2 ORDER BY collaboration_paper_count DESC, country_1, country_2 LIMIT 10",
+    "category": "collaboration analytics",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q035",
+    "question": "Which researchers have the most distinct coauthors?",
+    "gold_sql": "WITH coauthor_pairs AS (SELECT pa1.researcher_id AS researcher_id, pa2.researcher_id AS coauthor_id FROM paper_authors pa1 JOIN paper_authors pa2 ON pa1.paper_id = pa2.paper_id AND pa1.researcher_id <> pa2.researcher_id) SELECT r.full_name, COUNT(DISTINCT cp.coauthor_id) AS distinct_coauthors FROM coauthor_pairs cp JOIN researchers r ON r.researcher_id = cp.researcher_id GROUP BY r.full_name ORDER BY distinct_coauthors DESC, r.full_name LIMIT 10",
+    "category": "collaboration analytics",
+    "difficulty": "hard"
+  },
+  {
+    "id": "q036",
+    "question": "For each main topic, how many papers have at least five authors?",
+    "gold_sql": "WITH author_counts AS (SELECT paper_id, COUNT(*) AS author_count FROM paper_authors GROUP BY paper_id) SELECT p.topic_main, COUNT(*) AS paper_count FROM papers p JOIN author_counts ac ON ac.paper_id = p.paper_id WHERE ac.author_count >= 5 GROUP BY p.topic_main ORDER BY paper_count DESC, p.topic_main",
+    "category": "collaboration analytics",
+    "difficulty": "medium"
+  }
+]

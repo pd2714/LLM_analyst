@@ -1,0 +1,43 @@
+examples:
+  - question: Which venues published the most papers in quantum computing after 2020?
+    sql: |
+      SELECT
+          v.venue_name,
+          COUNT(DISTINCT p.paper_id) AS paper_count
+      FROM papers p
+      JOIN venues v ON p.venue_id = v.venue_id
+      WHERE p.topic_main = 'quantum computing'
+        AND p.publication_year > 2020
+      GROUP BY v.venue_name
+      ORDER BY paper_count DESC
+      LIMIT 10;
+  - question: How has machine learning for science output changed over time?
+    sql: |
+      SELECT
+          p.publication_year,
+          COUNT(DISTINCT p.paper_id) AS paper_count
+      FROM papers p
+      WHERE p.topic_main = 'machine learning for science'
+      GROUP BY p.publication_year
+      ORDER BY p.publication_year;
+  - question: Who are the most prolific researchers in topological materials?
+    sql: |
+      SELECT
+          r.full_name,
+          COUNT(DISTINCT p.paper_id) AS paper_count
+      FROM researchers r
+      JOIN paper_authors pa ON r.researcher_id = pa.researcher_id
+      JOIN papers p ON pa.paper_id = p.paper_id
+      WHERE p.topic_main = 'topological materials'
+      GROUP BY r.full_name
+      ORDER BY paper_count DESC
+      LIMIT 10;
+  - question: What is the average citation count by venue type?
+    sql: |
+      SELECT
+          v.venue_type,
+          ROUND(AVG(p.citation_count), 2) AS average_citations
+      FROM papers p
+      JOIN venues v ON p.venue_id = v.venue_id
+      GROUP BY v.venue_type
+      ORDER BY average_citations DESC;

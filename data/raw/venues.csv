@@ -1,0 +1,38 @@
+venue_id,venue_name,venue_type,publisher,field
+1,Journal of Quantum Materials,journal,Nature Portfolio,quantum materials
+2,Advanced Quantum Matter,journal,IOP Publishing,quantum materials
+3,Quantum Materials Letters,journal,ACM,quantum materials
+4,International Symposium on Quantum Materials,conference,APS,quantum materials
+5,Workshop on Emergent Quantum Phases,workshop,APS,quantum materials
+6,Condensed Matter Theory Review,journal,IOP Publishing,condensed matter theory
+7,Journal of Many-Body Physics,journal,Nature Portfolio,condensed matter theory
+8,Theory of Complex Materials,journal,ACM,condensed matter theory
+9,Conference on Theoretical Condensed Matter,conference,Elsevier,condensed matter theory
+10,School on Tensor and Many-Body Methods,workshop,Nature Portfolio,condensed matter theory
+11,Quantum Computing Systems,journal,IEEE,quantum computing
+12,Transactions on Quantum Information,journal,Wiley,quantum computing
+13,International Conference on Quantum Computing,conference,ACM,quantum computing
+14,Workshop on Quantum Algorithms,workshop,IOP Publishing,quantum computing
+15,Quantum Error Correction Summit,conference,ACM,quantum computing
+16,Machine Learning for Science,journal,IOP Publishing,machine learning for science
+17,Computational Discovery Letters,journal,IEEE,machine learning for science
+18,Conference on AI for Scientific Discovery,conference,Elsevier,machine learning for science
+19,Workshop on Scientific Foundation Models,workshop,IOP Publishing,machine learning for science
+20,Autonomous Research Systems Forum,conference,APS,machine learning for science
+21,Statistical Physics Reports,journal,IEEE,statistical physics
+22,Journal of Complex Statistical Systems,journal,Springer Nature,statistical physics
+23,Conference on Statistical Mechanics,conference,Elsevier,statistical physics
+24,Nonequilibrium and Fluctuations Workshop,workshop,Wiley,statistical physics
+25,Computational Materials Science Frontiers,journal,IOP Publishing,computational materials
+26,Electronic Structure Communications,journal,ACM,computational materials
+27,Conference on Computational Materials,conference,APS,computational materials
+28,Inverse Design Workshop,workshop,IOP Publishing,computational materials
+29,High-Throughput Materials Summit,conference,IEEE,computational materials
+30,Nonequilibrium Dynamics Journal,journal,APS,nonequilibrium dynamics
+31,Dynamics in Complex Matter,journal,APS,nonequilibrium dynamics
+32,Conference on Driven Quantum Systems,conference,Elsevier,nonequilibrium dynamics
+33,Workshop on Relaxation and Thermalization,workshop,Nature Portfolio,nonequilibrium dynamics
+34,Advanced Materials Systems,journal,IEEE,materials science
+35,Journal of Functional Materials,journal,Wiley,materials science
+36,Materials Discovery Conference,conference,Nature Portfolio,materials science
+37,2D and Neuromorphic Materials Workshop,workshop,IOP Publishing,materials science

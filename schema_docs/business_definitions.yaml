@@ -1,0 +1,23 @@
+metrics:
+  paper_count:
+    definition: Count of papers. Use COUNT(DISTINCT papers.paper_id) when joins could duplicate paper rows.
+  average_citations:
+    definition: Mean of papers.citation_count across the filtered paper set.
+  total_citations:
+    definition: Sum of papers.citation_count across the filtered paper set.
+  papers_per_year:
+    definition: Count of distinct papers grouped by papers.publication_year.
+  top_cited_papers:
+    definition: Papers ordered by citation_count descending, usually with a LIMIT clause.
+  prolific_authors:
+    definition: Researchers ordered by COUNT(DISTINCT paper_authors.paper_id) descending.
+  corresponding_author_count:
+    definition: Count of papers where paper_authors.is_corresponding is true for a researcher.
+  collaboration_count:
+    definition: Count of distinct co-authorship relationships or multi-author papers depending on the question wording.
+business_rules:
+  - When joining papers to paper_authors or paper_topics, prefer COUNT(DISTINCT papers.paper_id) for paper-level metrics.
+  - For topic analytics, a question about main topic can use papers.topic_main. A question about tagged topics should use paper_topics joined to topics.
+  - For venue analytics, average citations should usually be AVG(papers.citation_count).
+  - For researcher output, papers are attributed through paper_authors.
+  - For time trends, order by publication_year ascending.

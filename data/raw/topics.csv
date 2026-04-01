@@ -1,0 +1,25 @@
+topic_id,topic_name,topic_category
+1,moire materials,quantum materials
+2,twisted bilayer graphene,quantum materials
+3,topological materials,quantum materials
+4,condensed matter theory,theory
+5,quantum computing,quantum information
+6,machine learning for science,methods
+7,statistical physics,theory
+8,computational materials,materials
+9,nonequilibrium dynamics,theory
+10,superconductivity,quantum materials
+11,quantum error correction,quantum information
+12,quantum sensing,quantum information
+13,spintronics,materials
+14,2D materials,materials
+15,neuromorphic materials,materials
+16,foundation models for science,methods
+17,inverse materials design,methods
+18,high-throughput screening,methods
+19,correlated electron systems,quantum materials
+20,many-body localization,theory
+21,tensor networks,methods
+22,autonomous laboratories,methods
+23,quantum simulation,quantum information
+24,electronic structure methods,methods

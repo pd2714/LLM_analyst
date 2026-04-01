@@ -1,0 +1,1801 @@
+researcher_id,full_name,institution,country,primary_field,career_start_year
+1,Iris Nguyen,Australian National University,Australia,nonequilibrium dynamics,2006
+2,Priya Moore,Imperial College London,UK,machine learning for science,2019
+3,Yuna Tanaka,University of Oxford,UK,materials science,2015
+4,Aisha Moore,Shanghai Jiao Tong University,China,condensed matter theory,2020
+5,Ravi Nelson,Harvard University,USA,computational materials,2004
+6,Zoe Johnson,Technical University of Munich,Germany,quantum computing,2022
+7,Hiro Moore,Australian National University,Australia,statistical physics,2003
+8,Ananya Nelson,Caltech,USA,nonequilibrium dynamics,1996
+9,Leo Lee,University of California Berkeley,USA,computational materials,2013
+10,Daniel Perez,Kyoto University,Japan,materials science,2000
+11,Ravi Garcia,Shanghai Jiao Tong University,China,condensed matter theory,2004
+12,Mateo Roberts,University of Cambridge,UK,quantum materials,2014
+13,Kai Moore,KAIST,South Korea,statistical physics,2005
+14,Lena Hernandez,Princeton University,USA,computational materials,2016
+15,Owen Perez,University of Tokyo,Japan,computational materials,2016
+16,Arjun Roberts,National University of Singapore,Singapore,materials science,2011
+17,Kai Wright,Max Planck Institute for Solid State Research,Germany,quantum materials,2018
+18,Lucas Scott,Technical University of Munich,Germany,materials science,2023
+19,Owen Mitchell,University of California Berkeley,USA,machine learning for science,2022
+20,Nora Hall,University of Oxford,UK,materials science,2017
+21,Chloe Garcia,CNRS Paris,France,condensed matter theory,1997
+22,Ari Nelson,Seoul National University,South Korea,nonequilibrium dynamics,2020
+23,Ananya Tanaka,National University of Singapore,Singapore,materials science,2004
+24,Mina Kumar,National University of Singapore,Singapore,machine learning for science,2013
+25,Luca Turner,Indian Institute of Technology Bombay,India,nonequilibrium dynamics,2019
+26,Hiro Clark,Indian Institute of Technology Bombay,India,quantum materials,2002
+27,Emma Green,University of Toronto,Canada,quantum computing,2006
+28,Aisha Turner,ETH Zurich,Switzerland,materials science,1996
+29,Zoe Singh,EPFL,Switzerland,machine learning for science,2008
+30,Maya Patel,Shanghai Jiao Tong University,China,quantum computing,2015
+31,Chloe Roberts,Indian Institute of Technology Bombay,India,nonequilibrium dynamics,2002
+32,Isabella Wright,Australian National University,Australia,materials science,1998
+33,Owen Martin,Australian National University,Australia,statistical physics,2001
+34,Sofia Wright,University of Melbourne,Australia,nonequilibrium dynamics,2008
+35,David Johnson,Max Planck Institute for Solid State Research,Germany,nonequilibrium dynamics,2007
+36,Maya Singh,Shanghai Jiao Tong University,China,quantum computing,2003
+37,Grace Hall,University of Cambridge,UK,quantum materials,2020
+38,Zoe Nelson,CNRS Paris,France,condensed matter theory,2008
+39,Lena Brown,Shanghai Jiao Tong University,China,materials science,1996
+40,Camila Patel,EPFL,Switzerland,materials science,2020
+41,Leo Martinez,Stanford University,USA,materials science,2003
+42,Luca Nelson,Indian Institute of Science,India,materials science,2006
+43,Hiro Singh,Imperial College London,UK,computational materials,2001
+44,Nora Flores,University of Tokyo,Japan,nonequilibrium dynamics,2014
+45,Mila Adams,University of British Columbia,Canada,statistical physics,2017
+46,Mateo Young,Harvard University,USA,quantum materials,2011
+47,Yusuf Wilson,Australian National University,Australia,quantum computing,1997
+48,Hiro Brown,CNRS Paris,France,computational materials,2018
+49,Owen Green,University of Oxford,UK,statistical physics,2007
+50,Ravi Kim,Princeton University,USA,condensed matter theory,2004
+51,Ananya Turner,KAIST,South Korea,statistical physics,2017
+52,Owen Clark,EPFL,Switzerland,quantum materials,2023
+53,Nora Perez,MIT,USA,materials science,2023
+54,Daniel Kumar,National University of Singapore,Singapore,condensed matter theory,2024
+55,Arjun Allen,CNRS Paris,France,quantum materials,2003
+56,Arjun Chen,Stanford University,USA,computational materials,1996
+57,Mila Moore,Tsinghua University,China,quantum materials,2000
+58,Kai Kumar,Tsinghua University,China,quantum materials,2010
+59,Olivia Tanaka,Shanghai Jiao Tong University,China,statistical physics,1999
+60,Olivia Allen,University of Copenhagen,Denmark,statistical physics,2000
+61,Maya Lee,KAIST,South Korea,machine learning for science,2012
+62,David Patel,EPFL,Switzerland,nonequilibrium dynamics,2018
+63,Chloe Wright,Delft University of Technology,Netherlands,quantum computing,2006
+64,Ananya Kim,University of Melbourne,Australia,computational materials,2002
+65,Nora Brown,Princeton University,USA,materials science,2006
+66,Nora Lee,Princeton University,USA,machine learning for science,2009
+67,Hiro Flores,Delft University of Technology,Netherlands,quantum materials,2022
+68,Priya Martinez,Caltech,USA,nonequilibrium dynamics,2009
+69,Noah Hill,University of Copenhagen,Denmark,computational materials,1998
+70,Camila Tanaka,University of Toronto,Canada,nonequilibrium dynamics,2004
+71,Noah Baker,Kyoto University,Japan,statistical physics,2023
+72,Aisha Lee,Seoul National University,South Korea,materials science,2020
+73,Nora Baker,Australian National University,Australia,quantum computing,2002
+74,Noah Mitchell,EPFL,Switzerland,nonequilibrium dynamics,2014
+75,Arjun Anderson,Technical University of Munich,Germany,condensed matter theory,2021
+76,Nina Mitchell,University of Tokyo,Japan,quantum computing,2005
+77,Olivia Johnson,Princeton University,USA,machine learning for science,2018
+78,Leo Roberts,University of Melbourne,Australia,nonequilibrium dynamics,2012
+79,Maya Baker,KTH Royal Institute of Technology,Sweden,materials science,2020
+80,Hannah Flores,Australian National University,Australia,quantum computing,1999
+81,Sara Smith,MIT,USA,computational materials,2005
+82,Kai Turner,KTH Royal Institute of Technology,Sweden,nonequilibrium dynamics,2014
+83,Wei Green,National University of Singapore,Singapore,materials science,2014
+84,Arjun Green,University of Oxford,UK,quantum computing,2015
+85,Iris Anderson,Kyoto University,Japan,computational materials,1997
+86,Ananya Adams,Kyoto University,Japan,quantum materials,1997
+87,Priya Flores,University of California Berkeley,USA,quantum computing,1998
+88,Ananya Lee,University of Copenhagen,Denmark,statistical physics,2013
+89,Mateo Anderson,University of British Columbia,Canada,materials science,2008
+90,Emma Carter,Princeton University,USA,condensed matter theory,2018
+91,Ethan Martin,University of California Berkeley,USA,computational materials,2002
+92,Mina Perez,Delft University of Technology,Netherlands,computational materials,2016
+93,Priya Moore 2,University of Oxford,UK,materials science,2023
+94,Mateo Lee,Imperial College London,UK,computational materials,2024
+95,Lucas Wilson,KAIST,South Korea,materials science,2009
+96,Isabella Martinez,Australian National University,Australia,nonequilibrium dynamics,2011
+97,Iris Patel,KAIST,South Korea,quantum computing,1996
+98,Daniel Flores,University of California Berkeley,USA,machine learning for science,2000
+99,Sara Wright,KAIST,South Korea,materials science,2024
+100,Hiro Moore 2,Kyoto University,Japan,condensed matter theory,2008
+101,Luca Hall,Stanford University,USA,machine learning for science,2023
+102,Sara Roberts,University of São Paulo,Brazil,nonequilibrium dynamics,2015
+103,Mina Nelson,University of Copenhagen,Denmark,nonequilibrium dynamics,2012
+104,Elena Turner,Indian Institute of Technology Bombay,India,quantum computing,2013
+105,Iris Lee,Imperial College London,UK,materials science,2007
+106,Aisha Perez,University of Tokyo,Japan,computational materials,2021
+107,Nora Scott,Tsinghua University,China,quantum materials,2021
+108,Noah Scott,Peking University,China,machine learning for science,2000
+109,Daniel Hall,Kyoto University,Japan,statistical physics,2009
+110,Zoe Wright,CNRS Paris,France,condensed matter theory,2017
+111,Grace Smith,Technical University of Munich,Germany,quantum materials,2017
+112,Kai Lee,Princeton University,USA,statistical physics,2007
+113,Kai Baker,Seoul National University,South Korea,computational materials,2016
+114,Zoe Tanaka,EPFL,Switzerland,materials science,2022
+115,Leo King,Sorbonne University,France,quantum computing,2024
+116,Ethan Baker,KAIST,South Korea,nonequilibrium dynamics,2024
+117,Lucas Turner,Imperial College London,UK,statistical physics,2012
+118,Mila Mitchell,University of British Columbia,Canada,quantum materials,2018
+119,Elena Hill,ETH Zurich,Switzerland,quantum materials,2020
+120,Hannah Lee,University of Cambridge,UK,quantum computing,2001
+121,Yuna Roberts,University of Melbourne,Australia,quantum computing,1998
+122,Avery Perez,Harvard University,USA,machine learning for science,2010
+123,Olivia Hall,University of Chicago,USA,quantum materials,1997
+124,Mina Adams,Australian National University,Australia,nonequilibrium dynamics,2000
+125,Nina Martinez,National University of Singapore,Singapore,quantum computing,2011
+126,Maya Carter,EPFL,Switzerland,condensed matter theory,1998
+127,Kai Mitchell,Princeton University,USA,condensed matter theory,2016
+128,Mateo Hill,CNRS Paris,France,machine learning for science,2017
+129,Chloe Garcia 2,University of Tokyo,Japan,nonequilibrium dynamics,2009
+130,Kai Kumar 2,Caltech,USA,machine learning for science,1999
+131,Priya Perez,Seoul National University,South Korea,nonequilibrium dynamics,2016
+132,Chloe Patel,CNRS Paris,France,quantum computing,2021
+133,Leo Brown,Caltech,USA,nonequilibrium dynamics,2016
+134,Mina Flores,Kyoto University,Japan,quantum materials,2023
+135,Ananya Young,Seoul National University,South Korea,statistical physics,2009
+136,Lucas Perez,Caltech,USA,nonequilibrium dynamics,2024
+137,Noah Hill 2,University of Toronto,Canada,statistical physics,2004
+138,Mateo Singh,Sorbonne University,France,nonequilibrium dynamics,2023
+139,Daniel Adams,Australian National University,Australia,materials science,2005
+140,Chloe Anderson,Shanghai Jiao Tong University,China,computational materials,2015
+141,Wei Allen,MIT,USA,statistical physics,2001
+142,Nina Kumar,Imperial College London,UK,materials science,2017
+143,Mina Torres,Tsinghua University,China,materials science,2003
+144,Hiro Kim,University of São Paulo,Brazil,statistical physics,2021
+145,Leo Nguyen,University of Melbourne,Australia,computational materials,1998
+146,Hiro Hill,University of Barcelona,Spain,materials science,1998
+147,Mateo Nelson,Shanghai Jiao Tong University,China,condensed matter theory,2005
+148,Lena Carter,University of California Berkeley,USA,quantum computing,2015
+149,Sara Singh,Peking University,China,condensed matter theory,2006
+150,Leo Brown 2,Kyoto University,Japan,condensed matter theory,2020
+151,Olivia Lopez,Stanford University,USA,statistical physics,2008
+152,Mateo Wang,Harvard University,USA,materials science,2017
+153,David Martin,University of British Columbia,Canada,materials science,2020
+154,Hiro Lopez,University of Chicago,USA,quantum computing,2007
+155,Camila Torres,University of British Columbia,Canada,computational materials,2017
+156,Daniel King,Caltech,USA,nonequilibrium dynamics,2006
+157,Avery Brown,University of Cambridge,UK,materials science,2005
+158,Sara Carter,CNRS Paris,France,quantum materials,2000
+159,Daniel Adams 2,Indian Institute of Technology Bombay,India,quantum materials,2013
+160,Mila Thomas,Sorbonne University,France,machine learning for science,2017
+161,Camila Clark,Indian Institute of Technology Bombay,India,statistical physics,2024
+162,Camila Hernandez,Stanford University,USA,quantum computing,2001
+163,Yusuf Moore,Max Planck Institute for Solid State Research,Germany,quantum computing,2000
+164,Luca Moore,Imperial College London,UK,machine learning for science,2017
+165,Olivia Martin,Indian Institute of Technology Bombay,India,statistical physics,2021
+166,Camila Wilson,Tsinghua University,China,machine learning for science,2003
+167,Camila Adams,University of São Paulo,Brazil,quantum computing,2009
+168,Mina Smith,Sorbonne University,France,quantum materials,1998
+169,Ravi Anderson,University of Chicago,USA,quantum materials,2004
+170,Mateo Moore,Indian Institute of Technology Bombay,India,statistical physics,2002
+171,Sara Martinez,University of Toronto,Canada,machine learning for science,2001
+172,Olivia Clark,KAIST,South Korea,computational materials,2020
+173,Emma Perez,University of Melbourne,Australia,condensed matter theory,2004
+174,Chloe Clark,Indian Institute of Science,India,materials science,1996
+175,Hiro Martinez,University of Tokyo,Japan,machine learning for science,2009
+176,Ravi Kim 2,Caltech,USA,computational materials,1999
+177,Mina Wilson,University of Toronto,Canada,statistical physics,2001
+178,Isabella Torres,University of Copenhagen,Denmark,machine learning for science,2022
+179,Ari Johnson,Harvard University,USA,quantum materials,2022
+180,Yuna Scott,Shanghai Jiao Tong University,China,statistical physics,2007
+181,Daniel King 2,A*STAR,Singapore,nonequilibrium dynamics,2016
+182,Yuna Kumar,Tsinghua University,China,condensed matter theory,1996
+183,Nina Johnson,University of Chicago,USA,computational materials,2006
+184,Yuna Martin,University of Barcelona,Spain,nonequilibrium dynamics,2001
+185,Wei Baker,University of British Columbia,Canada,quantum materials,1997
+186,Mila Allen,University of Toronto,Canada,computational materials,2024
+187,Mateo Hall,National University of Singapore,Singapore,nonequilibrium dynamics,2016
+188,Chloe Wilson,University of Tokyo,Japan,machine learning for science,1997
+189,Ari Nelson 2,EPFL,Switzerland,machine learning for science,1996
+190,Ethan Flores,KAIST,South Korea,condensed matter theory,2009
+191,Iris Nelson,Technical University of Munich,Germany,condensed matter theory,2005
+192,Ravi Roberts,University of Barcelona,Spain,materials science,2008
+193,Olivia Singh,Technical University of Munich,Germany,quantum materials,2018
+194,Zoe Young,Max Planck Institute for Solid State Research,Germany,nonequilibrium dynamics,2006
+195,Camila Nguyen,University of Chicago,USA,quantum materials,2016
+196,Jun Hill,Indian Institute of Technology Bombay,India,materials science,1997
+197,Ananya King,University of Copenhagen,Denmark,quantum materials,1998
+198,Aisha Adams,University of Oxford,UK,quantum computing,2012
+199,Owen Clark 2,University of São Paulo,Brazil,quantum materials,2021
+200,Arjun Tanaka,Delft University of Technology,Netherlands,materials science,2006
+201,Noah Mitchell 2,Seoul National University,South Korea,nonequilibrium dynamics,2019
+202,Ravi Martinez,University of Cambridge,UK,nonequilibrium dynamics,2013
+203,Ananya Flores,University of Chicago,USA,computational materials,2010
+204,Leo Mitchell,National University of Singapore,Singapore,nonequilibrium dynamics,2013
+205,Lucas King,Australian National University,Australia,condensed matter theory,2006
+206,Emma Perez 2,Kyoto University,Japan,quantum computing,2009
+207,Jun King,Seoul National University,South Korea,statistical physics,1997
+208,Sara Young,Stanford University,USA,condensed matter theory,2011
+209,Kai Hall,Indian Institute of Science,India,computational materials,2017
+210,Isabella Thomas,EPFL,Switzerland,quantum materials,2018
+211,Hannah Moore,University of Copenhagen,Denmark,quantum computing,2015
+212,Mateo Smith,KTH Royal Institute of Technology,Sweden,nonequilibrium dynamics,2017
+213,Maya Singh 2,Seoul National University,South Korea,condensed matter theory,2005
+214,Jun Roberts,University of California Berkeley,USA,statistical physics,2007
+215,Mateo King,Peking University,China,statistical physics,2016
+216,Lucas Scott 2,Caltech,USA,condensed matter theory,2013
+217,Wei Nguyen,University of Oxford,UK,materials science,1998
+218,David Johnson 2,University of Copenhagen,Denmark,statistical physics,1998
+219,Grace Garcia,Tsinghua University,China,condensed matter theory,2003
+220,Luca Nguyen,Peking University,China,quantum materials,2002
+221,Zoe Perez,Indian Institute of Technology Bombay,India,nonequilibrium dynamics,2019
+222,Wei Patel,A*STAR,Singapore,machine learning for science,2007
+223,Leo Hernandez,University of California Berkeley,USA,statistical physics,2005
+224,Jun Wang,Indian Institute of Science,India,materials science,2006
+225,Sofia Kumar,Australian National University,Australia,materials science,2024
+226,Iris Kumar,Caltech,USA,nonequilibrium dynamics,2010
+227,Sofia Wang,University of Barcelona,Spain,condensed matter theory,2019
+228,Isabella Singh,Australian National University,Australia,quantum materials,2022
+229,Mateo Johnson,University of British Columbia,Canada,materials science,2000
+230,Jun Nguyen,University of Toronto,Canada,machine learning for science,2013
+231,Aisha Anderson,University of Chicago,USA,computational materials,2011
+232,Mina Wilson 2,Indian Institute of Science,India,condensed matter theory,1996
+233,Arjun Adams,Imperial College London,UK,nonequilibrium dynamics,1999
+234,Hannah Patel,University of Melbourne,Australia,nonequilibrium dynamics,1997
+235,Yuna King,Kyoto University,Japan,condensed matter theory,2023
+236,Sara Torres,Seoul National University,South Korea,condensed matter theory,2002
+237,Ethan Tanaka,MIT,USA,materials science,1997
+238,Iris Martinez,University of Cambridge,UK,machine learning for science,2011
+239,Yusuf Hall,University of California Berkeley,USA,nonequilibrium dynamics,2000
+240,Kai Adams,Imperial College London,UK,nonequilibrium dynamics,2013
+241,Chloe Johnson,Harvard University,USA,condensed matter theory,2016
+242,Ravi Nguyen,University of Melbourne,Australia,nonequilibrium dynamics,2012
+243,Yusuf Smith,Max Planck Institute for Solid State Research,Germany,nonequilibrium dynamics,1998
+244,Sara Singh 2,University of Barcelona,Spain,condensed matter theory,2008
+245,Sofia Clark,University of Oxford,UK,nonequilibrium dynamics,1997
+246,Chloe Hall,Sorbonne University,France,materials science,2012
+247,Mateo Lopez,Indian Institute of Technology Bombay,India,machine learning for science,2000
+248,Kai Lopez,Technical University of Munich,Germany,machine learning for science,2012
+249,Ravi Lopez,University of California Berkeley,USA,quantum computing,2008
+250,Sara Mitchell,CNRS Paris,France,machine learning for science,2015
+251,Ravi Nelson 2,University of Copenhagen,Denmark,quantum computing,1998
+252,Zoe Garcia,Technical University of Munich,Germany,machine learning for science,2018
+253,Aisha Garcia,Peking University,China,machine learning for science,2007
+254,Nora Brown 2,KAIST,South Korea,condensed matter theory,2008
+255,Arjun Smith,Indian Institute of Technology Bombay,India,machine learning for science,2016
+256,Jun Anderson,MIT,USA,quantum materials,2017
+257,Leo Thomas,CNRS Paris,France,materials science,2022
+258,Kai Hernandez,Technical University of Munich,Germany,computational materials,2024
+259,Avery Roberts,Peking University,China,condensed matter theory,2016
+260,Iris Johnson,Tsinghua University,China,quantum computing,1998
+261,Isabella Turner,MIT,USA,materials science,1996
+262,Elena Brown,University of Toronto,Canada,statistical physics,2014
+263,Ananya Hall,KTH Royal Institute of Technology,Sweden,materials science,2014
+264,Nora Chen,University of Melbourne,Australia,machine learning for science,2002
+265,Arjun Carter,Delft University of Technology,Netherlands,quantum computing,2019
+266,Arjun Roberts 2,Delft University of Technology,Netherlands,quantum materials,2002
+267,Daniel Hall 2,University of Oxford,UK,quantum computing,2013
+268,Camila Young,Shanghai Jiao Tong University,China,quantum materials,2018
+269,Chloe Hall 2,Indian Institute of Science,India,computational materials,2011
+270,Mila Singh,Princeton University,USA,machine learning for science,2011
+271,Mateo Brown,EPFL,Switzerland,computational materials,2002
+272,Chloe Wang,University of British Columbia,Canada,nonequilibrium dynamics,1997
+273,Nina Green,University of California Berkeley,USA,nonequilibrium dynamics,2011
+274,Aisha Brown,Caltech,USA,condensed matter theory,2002
+275,Aisha Johnson,Kyoto University,Japan,statistical physics,2014
+276,Aisha Hernandez,Peking University,China,statistical physics,2022
+277,Noah Nelson,University of Chicago,USA,quantum computing,2021
+278,Noah Turner,Princeton University,USA,statistical physics,2009
+279,Camila Moore,Indian Institute of Science,India,quantum computing,2018
+280,Isabella Chen,University of São Paulo,Brazil,statistical physics,2022
+281,Camila Martinez,MIT,USA,machine learning for science,2001
+282,Zoe Thomas,Harvard University,USA,nonequilibrium dynamics,2004
+283,Jun Adams,University of Oxford,UK,machine learning for science,2023
+284,Owen Wright,Shanghai Jiao Tong University,China,machine learning for science,2010
+285,Aisha Martinez,Tsinghua University,China,materials science,2002
+286,Noah King,University of Toronto,Canada,nonequilibrium dynamics,2015
+287,Ananya Moore,Delft University of Technology,Netherlands,quantum computing,2016
+288,David King,University of Copenhagen,Denmark,nonequilibrium dynamics,2017
+289,Arjun Torres,Tsinghua University,China,statistical physics,2019
+290,Noah Brown,Sorbonne University,France,computational materials,2003
+291,Mila Thomas 2,University of British Columbia,Canada,materials science,2005
+292,Owen Anderson,Delft University of Technology,Netherlands,condensed matter theory,1999
+293,Daniel Turner,National University of Singapore,Singapore,computational materials,2003
+294,Mila Wang,Princeton University,USA,condensed matter theory,2014
+295,Elena Carter,University of São Paulo,Brazil,statistical physics,2024
+296,Olivia Tanaka 2,Indian Institute of Technology Bombay,India,machine learning for science,2004
+297,Isabella Adams,University of Toronto,Canada,nonequilibrium dynamics,2009
+298,Jun Hall,University of Copenhagen,Denmark,materials science,2001
+299,Lena Flores,KTH Royal Institute of Technology,Sweden,computational materials,2009
+300,Arjun Roberts 3,University of Oxford,UK,quantum materials,1999
+301,Jun Martin,ETH Zurich,Switzerland,computational materials,2014
+302,Ananya Allen,University of Oxford,UK,quantum computing,2021
+303,Mila Brown,Shanghai Jiao Tong University,China,nonequilibrium dynamics,2015
+304,Maya Baker 2,University of Cambridge,UK,nonequilibrium dynamics,2021
+305,Leo King 2,University of São Paulo,Brazil,materials science,2000
+306,Leo Nguyen 2,Sorbonne University,France,materials science,2000
+307,Grace Brown,Kyoto University,Japan,machine learning for science,2008
+308,Mina Tanaka,Peking University,China,materials science,2016
+309,Avery Torres,University of Melbourne,Australia,statistical physics,2022
+310,Nora Young,University of Melbourne,Australia,condensed matter theory,2013
+311,Iris Tanaka,University of Melbourne,Australia,quantum computing,2001
+312,Sofia Torres,University of Barcelona,Spain,condensed matter theory,2009
+313,Yuna Wilson,University of Melbourne,Australia,condensed matter theory,2018
+314,Ananya Nelson 2,University of Chicago,USA,quantum computing,2005
+315,Avery Hernandez,University of British Columbia,Canada,statistical physics,2023
+316,Zoe Nelson 2,Indian Institute of Technology Bombay,India,materials science,1998
+317,Mateo Turner,University of Copenhagen,Denmark,computational materials,2002
+318,Yusuf Moore 2,University of Melbourne,Australia,nonequilibrium dynamics,2003
+319,Zoe Anderson,Indian Institute of Technology Bombay,India,machine learning for science,1996
+320,Avery Hill,Harvard University,USA,nonequilibrium dynamics,2006
+321,Iris Kim,University of California Berkeley,USA,quantum materials,1999
+322,Sara Carter 2,MIT,USA,quantum computing,2002
+323,Luca Thomas,Tsinghua University,China,materials science,2000
+324,Grace Singh,Kyoto University,Japan,condensed matter theory,2004
+325,Hannah Allen,University of Cambridge,UK,quantum computing,2008
+326,Lena Carter 2,ETH Zurich,Switzerland,statistical physics,2017
+327,Noah Hall,Caltech,USA,machine learning for science,2013
+328,Avery Young,KAIST,South Korea,machine learning for science,2019
+329,Iris Hill,KAIST,South Korea,materials science,1996
+330,Lena Brown 2,Max Planck Institute for Solid State Research,Germany,materials science,2002
+331,Ari Lopez,Shanghai Jiao Tong University,China,materials science,2011
+332,Leo Allen,University of British Columbia,Canada,condensed matter theory,2024
+333,Hiro Green,Tsinghua University,China,materials science,2009
+334,Ethan Thomas,University of Oxford,UK,condensed matter theory,2021
+335,Kai Scott,Seoul National University,South Korea,computational materials,2018
+336,Luca Clark,University of São Paulo,Brazil,condensed matter theory,2000
+337,Lena Hall,Australian National University,Australia,quantum computing,2016
+338,Hiro Singh 2,Tsinghua University,China,nonequilibrium dynamics,1998
+339,Chloe Scott,University of São Paulo,Brazil,quantum materials,2015
+340,Mateo Lee 2,Technical University of Munich,Germany,statistical physics,2022
+341,Camila Thomas,University of Copenhagen,Denmark,statistical physics,2004
+342,Hiro Garcia,Delft University of Technology,Netherlands,nonequilibrium dynamics,2014
+343,Maya Johnson,Shanghai Jiao Tong University,China,machine learning for science,2001
+344,Ravi Adams,Sorbonne University,France,materials science,2009
+345,Elena Garcia,Tsinghua University,China,condensed matter theory,2007
+346,Zoe Patel,University of California Berkeley,USA,condensed matter theory,2018
+347,Owen Martin 2,University of British Columbia,Canada,materials science,2017
+348,Iris Anderson 2,University of California Berkeley,USA,materials science,2019
+349,Priya Brown,Seoul National University,South Korea,nonequilibrium dynamics,2000
+350,Lucas Brown,Delft University of Technology,Netherlands,machine learning for science,2014
+351,Hannah Allen 2,Stanford University,USA,condensed matter theory,2008
+352,Mila Perez,Harvard University,USA,statistical physics,2005
+353,Hiro Kim 2,MIT,USA,materials science,2008
+354,Noah Singh,University of Copenhagen,Denmark,statistical physics,2016
+355,Nina Young,Australian National University,Australia,quantum materials,2008
+356,Jun Perez,University of Tokyo,Japan,quantum computing,2015
+357,Daniel Roberts,Princeton University,USA,materials science,2008
+358,Avery Carter,Caltech,USA,computational materials,2008
+359,Olivia Nelson,University of California Berkeley,USA,quantum materials,1998
+360,Jun Tanaka,University of Oxford,UK,condensed matter theory,2001
+361,Daniel Perez 2,University of California Berkeley,USA,machine learning for science,2013
+362,Luca Torres,University of British Columbia,Canada,materials science,2001
+363,Sara Tanaka,University of California Berkeley,USA,quantum materials,2015
+364,Aisha Johnson 2,EPFL,Switzerland,materials science,2017
+365,Kai Wright 2,Tsinghua University,China,machine learning for science,2000
+366,Yusuf Scott,Indian Institute of Technology Bombay,India,nonequilibrium dynamics,2015
+367,Luca Wang,Princeton University,USA,computational materials,2010
+368,Olivia Martin 2,KAIST,South Korea,quantum materials,1997
+369,Ananya Martinez,KTH Royal Institute of Technology,Sweden,computational materials,1998
+370,Sofia Flores,Shanghai Jiao Tong University,China,computational materials,2014
+371,Noah Nelson 2,University of Oxford,UK,computational materials,2010
+372,Hiro Smith,KAIST,South Korea,machine learning for science,1999
+373,Avery Young 2,University of Cambridge,UK,computational materials,2007
+374,Wei Allen 2,University of British Columbia,Canada,quantum materials,2016
+375,Isabella Wilson,Technical University of Munich,Germany,machine learning for science,2004
+376,Lena Wang,Max Planck Institute for Solid State Research,Germany,nonequilibrium dynamics,2020
+377,David Mitchell,University of Melbourne,Australia,nonequilibrium dynamics,2014
+378,Camila Johnson,CNRS Paris,France,materials science,2008
+379,Maya Green,KAIST,South Korea,materials science,2012
+380,Hannah Smith,Stanford University,USA,materials science,2020
+381,Hannah Chen,Peking University,China,machine learning for science,1998
+382,Maya Wright,ETH Zurich,Switzerland,computational materials,2004
+383,Nina Kim,MIT,USA,computational materials,2010
+384,Mateo Torres,Shanghai Jiao Tong University,China,nonequilibrium dynamics,2017
+385,Lucas Wright,Caltech,USA,materials science,1996
+386,Camila Anderson,MIT,USA,materials science,1998
+387,Lucas Kumar,University of Copenhagen,Denmark,quantum materials,2007
+388,Owen Scott,EPFL,Switzerland,machine learning for science,1997
+389,Hiro Hall,Technical University of Munich,Germany,materials science,2001
+390,Emma Baker,University of Copenhagen,Denmark,statistical physics,2020
+391,Owen Lee,University of California Berkeley,USA,computational materials,2018
+392,Iris Patel 2,University of British Columbia,Canada,computational materials,2017
+393,Ravi Anderson 2,University of Cambridge,UK,machine learning for science,2014
+394,Mila King,Caltech,USA,computational materials,2003
+395,Mila Nelson,University of British Columbia,Canada,quantum materials,2005
+396,Ethan Scott,Shanghai Jiao Tong University,China,quantum computing,2018
+397,Mila Wilson,Technical University of Munich,Germany,statistical physics,2018
+398,Mateo Kumar,Indian Institute of Technology Bombay,India,computational materials,2019
+399,Luca Garcia,University of Tokyo,Japan,statistical physics,2008
+400,Noah Johnson,University of Cambridge,UK,quantum computing,2017
+401,Hannah Turner,Imperial College London,UK,machine learning for science,2010
+402,Lena Hill,EPFL,Switzerland,quantum computing,2003
+403,Priya Hill,Imperial College London,UK,quantum materials,2011
+404,Ethan Garcia,National University of Singapore,Singapore,condensed matter theory,1997
+405,Lucas Wang,Shanghai Jiao Tong University,China,computational materials,1999
+406,Ethan Martin 2,Caltech,USA,quantum materials,2014
+407,Nina King,University of Tokyo,Japan,computational materials,1999
+408,Mateo Turner 2,Stanford University,USA,machine learning for science,2014
+409,Yuna Carter,KTH Royal Institute of Technology,Sweden,computational materials,2019
+410,Avery Hernandez 2,Tsinghua University,China,statistical physics,2008
+411,Emma Nelson,Delft University of Technology,Netherlands,quantum computing,2004
+412,Ravi Carter,University of Chicago,USA,computational materials,1997
+413,Elena Roberts,University of Oxford,UK,materials science,2016
+414,Luca Mitchell,National University of Singapore,Singapore,nonequilibrium dynamics,1996
+415,Olivia King,A*STAR,Singapore,materials science,1997
+416,Noah King 2,Peking University,China,machine learning for science,2022
+417,Avery Garcia,University of Chicago,USA,quantum computing,2016
+418,Nora Carter,Princeton University,USA,materials science,1999
+419,Daniel Smith,Caltech,USA,nonequilibrium dynamics,2002
+420,Nora Hernandez,Princeton University,USA,statistical physics,2004
+421,Leo Patel,Tsinghua University,China,statistical physics,1999
+422,Aisha Allen,Australian National University,Australia,condensed matter theory,1998
+423,Olivia Chen,University of São Paulo,Brazil,quantum materials,1998
+424,Emma Carter 2,University of Toronto,Canada,machine learning for science,1999
+425,Luca Hall 2,University of Melbourne,Australia,statistical physics,1997
+426,Daniel Tanaka,Technical University of Munich,Germany,computational materials,1996
+427,Wei Baker 2,Delft University of Technology,Netherlands,quantum materials,2003
+428,Priya Hill 2,University of Toronto,Canada,quantum materials,2019
+429,Chloe Young,University of Melbourne,Australia,statistical physics,2007
+430,Ethan Torres,Harvard University,USA,nonequilibrium dynamics,2010
+431,Zoe Moore,University of California Berkeley,USA,machine learning for science,2015
+432,Priya Lee,University of Tokyo,Japan,nonequilibrium dynamics,2003
+433,Jun Roberts 2,MIT,USA,quantum materials,2003
+434,Lena Baker,University of Oxford,UK,quantum computing,2009
+435,Zoe Kumar,University of Toronto,Canada,quantum computing,2005
+436,Isabella Baker,Seoul National University,South Korea,nonequilibrium dynamics,2011
+437,Mina Chen,A*STAR,Singapore,statistical physics,2014
+438,Isabella Moore,University of Oxford,UK,quantum materials,2016
+439,Avery Patel,University of Toronto,Canada,machine learning for science,2003
+440,Isabella Scott,MIT,USA,machine learning for science,2011
+441,Lena Patel,MIT,USA,machine learning for science,2000
+442,Yuna Roberts 2,University of São Paulo,Brazil,nonequilibrium dynamics,2015
+443,Mateo Allen,Imperial College London,UK,condensed matter theory,2023
+444,Wei Garcia,Max Planck Institute for Solid State Research,Germany,quantum materials,2013
+445,Ravi Nguyen 2,Caltech,USA,nonequilibrium dynamics,1997
+446,Ravi Mitchell,University of California Berkeley,USA,computational materials,2001
+447,Noah Flores,MIT,USA,materials science,2018
+448,Lena Smith,Stanford University,USA,computational materials,2023
+449,Elena Hernandez,University of Oxford,UK,computational materials,1999
+450,Lucas Young,Stanford University,USA,computational materials,2015
+451,Priya Thomas,ETH Zurich,Switzerland,statistical physics,1997
+452,David King 2,ETH Zurich,Switzerland,computational materials,2013
+453,Priya Lee 2,Shanghai Jiao Tong University,China,machine learning for science,2005
+454,Sofia Roberts,University of Toronto,Canada,machine learning for science,2014
+455,Yuna Flores,Indian Institute of Science,India,statistical physics,2019
+456,Yuna Young,Imperial College London,UK,nonequilibrium dynamics,2004
+457,Chloe Hernandez,Australian National University,Australia,statistical physics,2006
+458,Mina Baker,Shanghai Jiao Tong University,China,nonequilibrium dynamics,2002
+459,Elena Anderson,Princeton University,USA,nonequilibrium dynamics,2000
+460,Camila Torres 2,Kyoto University,Japan,computational materials,2006
+461,Yuna Roberts 3,University of Copenhagen,Denmark,materials science,2010
+462,Elena Johnson,Indian Institute of Technology Bombay,India,condensed matter theory,2010
+463,Priya Perez 2,University of California Berkeley,USA,quantum computing,2009
+464,Wei Kumar,Technical University of Munich,Germany,condensed matter theory,2013
+465,Emma Lee,CNRS Paris,France,condensed matter theory,2012
+466,Leo Anderson,Peking University,China,quantum materials,2008
+467,Ari Smith,CNRS Paris,France,computational materials,2023
+468,Lena Lee,Tsinghua University,China,condensed matter theory,2020
+469,Iris Hernandez,University of California Berkeley,USA,machine learning for science,2016
+470,Lucas Flores,University of Copenhagen,Denmark,quantum materials,2007
+471,Daniel Wright,Imperial College London,UK,quantum materials,2008
+472,Yusuf Moore 3,University of Oxford,UK,quantum materials,2010
+473,Zoe Lee,University of Cambridge,UK,nonequilibrium dynamics,1999
+474,Ethan Roberts,A*STAR,Singapore,computational materials,1999
+475,Mateo Garcia,National University of Singapore,Singapore,quantum materials,2005
+476,Emma Mitchell,Stanford University,USA,materials science,2011
+477,Emma Hall,National University of Singapore,Singapore,computational materials,2009
+478,Mila Kumar,A*STAR,Singapore,materials science,2000
+479,Nina Hernandez,Peking University,China,statistical physics,1999
+480,Avery Scott,University of Toronto,Canada,statistical physics,2009
+481,Avery Wang,University of Copenhagen,Denmark,nonequilibrium dynamics,2005
+482,Mateo Chen,Australian National University,Australia,computational materials,1996
+483,Ananya Kim 2,MIT,USA,machine learning for science,2010
+484,Yuna Tanaka 2,Delft University of Technology,Netherlands,quantum computing,2000
+485,Mila Chen,Caltech,USA,condensed matter theory,2007
+486,Maya King,Kyoto University,Japan,nonequilibrium dynamics,2017
+487,Chloe King,Tsinghua University,China,quantum materials,2017
+488,Leo Brown 3,University of São Paulo,Brazil,quantum materials,2018
+489,Hannah Singh,University of California Berkeley,USA,computational materials,1996
+490,Hannah Kim,University of British Columbia,Canada,quantum materials,1996
+491,Daniel Clark,University of British Columbia,Canada,quantum materials,1999
+492,Noah Singh 2,KTH Royal Institute of Technology,Sweden,condensed matter theory,2017
+493,Aisha Baker,Princeton University,USA,statistical physics,2020
+494,Camila Thomas 2,University of California Berkeley,USA,quantum computing,2024
+495,Chloe Hernandez 2,University of Tokyo,Japan,nonequilibrium dynamics,2009
+496,Wei Garcia 2,University of São Paulo,Brazil,nonequilibrium dynamics,2005
+497,Ananya Martin,University of Melbourne,Australia,quantum materials,2020
+498,Aisha Adams 2,KAIST,South Korea,quantum computing,2011
+499,Isabella Roberts,MIT,USA,condensed matter theory,1998
+500,Kai Carter,Indian Institute of Technology Bombay,India,condensed matter theory,2004
+501,Olivia Patel,University of Cambridge,UK,materials science,2012
+502,Emma Scott,Harvard University,USA,nonequilibrium dynamics,1998
+503,Hiro Garcia 2,University of Chicago,USA,quantum materials,2012
+504,Ethan Anderson,Princeton University,USA,quantum materials,1998
+505,Camila Lopez,KAIST,South Korea,condensed matter theory,2012
+506,Camila Turner,Peking University,China,condensed matter theory,2021
+507,Chloe Hernandez 3,ETH Zurich,Switzerland,statistical physics,2016
+508,Arjun Lopez,University of Tokyo,Japan,machine learning for science,2004
+509,Hiro Roberts,Shanghai Jiao Tong University,China,machine learning for science,1999
+510,Nora Wang,University of Cambridge,UK,nonequilibrium dynamics,2017
+511,Mateo Martinez,Indian Institute of Technology Bombay,India,materials science,2017
+512,Zoe Hernandez,University of Toronto,Canada,quantum computing,2013
+513,Leo Martinez 2,KAIST,South Korea,quantum computing,2016
+514,Owen Nguyen,Indian Institute of Science,India,materials science,2022
+515,Zoe Anderson 2,Delft University of Technology,Netherlands,machine learning for science,2006
+516,Iris Roberts,University of Toronto,Canada,machine learning for science,2004
+517,Ravi Adams 2,Peking University,China,nonequilibrium dynamics,1997
+518,Jun Hill 2,University of Melbourne,Australia,quantum materials,1998
+519,Mila Hill,A*STAR,Singapore,condensed matter theory,2003
+520,Priya Martinez 2,Peking University,China,nonequilibrium dynamics,2015
+521,Maya Kim,University of Melbourne,Australia,statistical physics,2001
+522,Mina Chen 2,EPFL,Switzerland,machine learning for science,1998
+523,Jun Lopez,KTH Royal Institute of Technology,Sweden,quantum computing,2008
+524,Sofia Baker,CNRS Paris,France,statistical physics,2007
+525,Grace Smith 2,Shanghai Jiao Tong University,China,quantum materials,2003
+526,Noah Brown 2,Tsinghua University,China,nonequilibrium dynamics,2008
+527,Elena Anderson 2,MIT,USA,materials science,2023
+528,Ananya Torres,University of Oxford,UK,materials science,2012
+529,Elena Singh,University of Melbourne,Australia,quantum materials,2013
+530,Noah Young,Technical University of Munich,Germany,nonequilibrium dynamics,2008
+531,Grace Lopez,MIT,USA,machine learning for science,1999
+532,Ravi Scott,University of California Berkeley,USA,machine learning for science,2006
+533,Isabella Allen,MIT,USA,machine learning for science,2024
+534,Mila Torres,Harvard University,USA,quantum materials,2022
+535,Zoe Roberts,University of São Paulo,Brazil,computational materials,2004
+536,Aisha Adams 3,Shanghai Jiao Tong University,China,machine learning for science,1996
+537,Ananya Wilson,Technical University of Munich,Germany,condensed matter theory,2022
+538,Sofia Nelson,Imperial College London,UK,statistical physics,2013
+539,Mila Chen 2,University of California Berkeley,USA,computational materials,2023
+540,Mina Patel,University of Melbourne,Australia,statistical physics,2013
+541,Mila Young,ETH Zurich,Switzerland,materials science,2004
+542,Yusuf Hill,KTH Royal Institute of Technology,Sweden,materials science,2011
+543,Camila Smith,Technical University of Munich,Germany,quantum computing,1999
+544,Maya Johnson 2,Stanford University,USA,computational materials,2012
+545,Ari Chen,University of Chicago,USA,quantum materials,1998
+546,Daniel Thomas,University of Barcelona,Spain,condensed matter theory,2007
+547,Lena Chen,MIT,USA,machine learning for science,2002
+548,Yusuf Kim,KAIST,South Korea,nonequilibrium dynamics,1996
+549,Ari Kumar,Max Planck Institute for Solid State Research,Germany,quantum materials,1998
+550,Nina Nguyen,Peking University,China,quantum materials,2014
+551,Elena Flores,Peking University,China,condensed matter theory,2014
+552,Lena Scott,University of California Berkeley,USA,quantum materials,2011
+553,Sara Adams,Imperial College London,UK,quantum materials,2009
+554,Jun Martinez,Australian National University,Australia,machine learning for science,2020
+555,Avery Patel 2,MIT,USA,quantum computing,2010
+556,Aisha Torres,Harvard University,USA,nonequilibrium dynamics,2009
+557,Zoe Torres,Indian Institute of Science,India,computational materials,2018
+558,Ananya Perez,University of British Columbia,Canada,computational materials,2014
+559,Jun Wright,University of Chicago,USA,machine learning for science,2015
+560,Aisha Wright,Stanford University,USA,statistical physics,1999
+561,Mila Torres 2,University of Toronto,Canada,machine learning for science,2020
+562,Mateo King 2,CNRS Paris,France,quantum materials,2023
+563,Chloe Wilson 2,Harvard University,USA,quantum materials,2005
+564,Arjun Hill,University of Cambridge,UK,quantum materials,2009
+565,Lucas Nguyen,Caltech,USA,nonequilibrium dynamics,1996
+566,Nora Singh,ETH Zurich,Switzerland,condensed matter theory,2024
+567,Zoe Mitchell,University of São Paulo,Brazil,materials science,2014
+568,Wei Allen 3,University of Tokyo,Japan,materials science,2003
+569,Sofia Martin,University of Cambridge,UK,quantum computing,2006
+570,Nora Young 2,Kyoto University,Japan,computational materials,2022
+571,Ethan Smith,MIT,USA,machine learning for science,2011
+572,Lena Johnson,KAIST,South Korea,machine learning for science,2018
+573,Aisha Scott,Indian Institute of Technology Bombay,India,materials science,2022
+574,Emma Garcia,University of Copenhagen,Denmark,materials science,2011
+575,Mina Thomas,University of Melbourne,Australia,statistical physics,1997
+576,Mila Kumar 2,Technical University of Munich,Germany,machine learning for science,2003
+577,Jun Carter,University of Chicago,USA,quantum computing,2021
+578,Grace Chen,Stanford University,USA,statistical physics,2020
+579,Emma Young,University of Toronto,Canada,machine learning for science,2024
+580,Sofia Nguyen,University of Toronto,Canada,machine learning for science,2005
+581,Nina Torres,Seoul National University,South Korea,quantum computing,2020
+582,Priya Hill 3,Technical University of Munich,Germany,computational materials,2017
+583,Ananya Smith,Australian National University,Australia,quantum computing,2024
+584,Ananya Mitchell,Kyoto University,Japan,quantum computing,2008
+585,Lucas Lopez,KTH Royal Institute of Technology,Sweden,quantum computing,2001
+586,Yusuf Perez,Stanford University,USA,statistical physics,2005
+587,Daniel Green,Seoul National University,South Korea,machine learning for science,1998
+588,Elena Martinez,Peking University,China,nonequilibrium dynamics,2017
+589,David Singh,Stanford University,USA,machine learning for science,2023
+590,Sara Hall,Caltech,USA,nonequilibrium dynamics,2016
+591,Avery Adams,University of Chicago,USA,quantum materials,2023
+592,Aisha Roberts,University of Toronto,Canada,materials science,2024
+593,Ravi Garcia 2,National University of Singapore,Singapore,quantum computing,2006
+594,Zoe Wilson,Max Planck Institute for Solid State Research,Germany,machine learning for science,2022
+595,Nina Young 2,CNRS Paris,France,condensed matter theory,2000
+596,Leo Nguyen 3,Delft University of Technology,Netherlands,quantum computing,2018
+597,David Thomas,University of California Berkeley,USA,computational materials,2007
+598,Maya Kumar,University of São Paulo,Brazil,statistical physics,2016
+599,Maya Thomas,University of São Paulo,Brazil,machine learning for science,1997
+600,Ari Baker,University of Toronto,Canada,condensed matter theory,2001
+601,Maya Perez,Imperial College London,UK,quantum computing,2012
+602,Yusuf Martinez,CNRS Paris,France,quantum materials,1997
+603,Olivia Chen 2,Princeton University,USA,machine learning for science,2019
+604,Ravi Young,Imperial College London,UK,machine learning for science,2001
+605,Hannah Roberts,Harvard University,USA,nonequilibrium dynamics,2021
+606,Sara King,Max Planck Institute for Solid State Research,Germany,materials science,2008
+607,Yusuf Baker,University of São Paulo,Brazil,condensed matter theory,2003
+608,Priya Wang,University of Chicago,USA,nonequilibrium dynamics,2017
+609,Owen Thomas,KTH Royal Institute of Technology,Sweden,computational materials,2015
+610,Yuna Turner,University of Barcelona,Spain,condensed matter theory,2004
+611,Lena Allen,Princeton University,USA,quantum computing,2018
+612,Yusuf Brown,University of Melbourne,Australia,computational materials,2020
+613,Sara Garcia,EPFL,Switzerland,nonequilibrium dynamics,2010
+614,Owen Scott 2,EPFL,Switzerland,quantum computing,1997
+615,Kai Baker 2,University of Barcelona,Spain,machine learning for science,2021
+616,Grace Perez,Harvard University,USA,nonequilibrium dynamics,2010
+617,Owen Lopez,Indian Institute of Technology Bombay,India,quantum computing,1999
+618,Zoe Mitchell 2,Harvard University,USA,condensed matter theory,2007
+619,Chloe Wilson 3,ETH Zurich,Switzerland,materials science,2012
+620,Yuna Baker,University of Melbourne,Australia,nonequilibrium dynamics,2008
+621,Olivia Garcia,A*STAR,Singapore,nonequilibrium dynamics,2008
+622,Luca Perez,Sorbonne University,France,nonequilibrium dynamics,2024
+623,Iris Lee 2,University of Copenhagen,Denmark,statistical physics,2005
+624,Mateo Smith 2,MIT,USA,nonequilibrium dynamics,2009
+625,Chloe Green,Sorbonne University,France,materials science,1996
+626,Isabella Scott 2,University of Copenhagen,Denmark,statistical physics,2016
+627,Ravi Adams 3,Indian Institute of Science,India,materials science,2008
+628,Luca Baker,Indian Institute of Science,India,nonequilibrium dynamics,2010
+629,David Lopez,Tsinghua University,China,statistical physics,1996
+630,Grace Hall 2,Kyoto University,Japan,machine learning for science,2004
+631,Ari Smith 2,CNRS Paris,France,computational materials,2019
+632,Elena Martinez 2,Caltech,USA,statistical physics,1998
+633,Yuna Young 2,Australian National University,Australia,quantum computing,2016
+634,Aisha Carter,Imperial College London,UK,materials science,2022
+635,Ananya Moore 2,Caltech,USA,nonequilibrium dynamics,2012
+636,Lena Moore,Delft University of Technology,Netherlands,condensed matter theory,2002
+637,Priya Smith,University of Chicago,USA,materials science,2017
+638,Priya Perez 3,University of Melbourne,Australia,computational materials,2001
+639,Maya Moore,Peking University,China,condensed matter theory,1999
+640,Elena Tanaka,National University of Singapore,Singapore,materials science,2008
+641,Ananya Wilson 2,University of British Columbia,Canada,materials science,2004
+642,Lena Chen 2,Princeton University,USA,statistical physics,2009
+643,Nina Johnson 2,University of Toronto,Canada,quantum materials,1996
+644,Mateo Allen 2,University of British Columbia,Canada,condensed matter theory,2010
+645,Mateo Torres 2,MIT,USA,quantum computing,1996
+646,Lucas Chen,Imperial College London,UK,statistical physics,2023
+647,Lena Scott 2,Shanghai Jiao Tong University,China,condensed matter theory,2000
+648,Chloe Tanaka,Caltech,USA,quantum materials,2001
+649,Sofia King,Peking University,China,statistical physics,1998
+650,Ravi Roberts 2,Caltech,USA,nonequilibrium dynamics,1999
+651,Sofia Clark 2,Peking University,China,nonequilibrium dynamics,2009
+652,David Carter,University of Copenhagen,Denmark,quantum materials,2024
+653,Yusuf Flores,Peking University,China,materials science,2017
+654,Ravi Wright,Stanford University,USA,materials science,2004
+655,Nina Martinez 2,University of Barcelona,Spain,quantum materials,2007
+656,Olivia Hernandez,Sorbonne University,France,materials science,1996
+657,Wei Smith,CNRS Paris,France,machine learning for science,2016
+658,Kai Green,Stanford University,USA,quantum materials,1998
+659,Zoe Brown,University of Cambridge,UK,quantum materials,2023
+660,David Kumar,Kyoto University,Japan,machine learning for science,2001
+661,Owen Baker,KAIST,South Korea,machine learning for science,2004
+662,Owen Green 2,Indian Institute of Science,India,condensed matter theory,2010
+663,Luca Young,Shanghai Jiao Tong University,China,quantum computing,1996
+664,Owen Wilson,Sorbonne University,France,nonequilibrium dynamics,2023
+665,Iris Turner,Tsinghua University,China,quantum materials,2017
+666,Lucas Roberts,Max Planck Institute for Solid State Research,Germany,quantum materials,2018
+667,Ethan Wang,National University of Singapore,Singapore,materials science,2021
+668,Mateo Hall 2,A*STAR,Singapore,materials science,2002
+669,Leo Anderson 2,Imperial College London,UK,nonequilibrium dynamics,1997
+670,Avery Mitchell,Tsinghua University,China,condensed matter theory,2010
+671,Grace Martinez,Tsinghua University,China,computational materials,2006
+672,David Brown,MIT,USA,quantum computing,2019
+673,Ananya Roberts,Caltech,USA,nonequilibrium dynamics,2002
+674,Camila Kumar,A*STAR,Singapore,quantum computing,2011
+675,Daniel King 3,Sorbonne University,France,nonequilibrium dynamics,2013
+676,Lucas Hernandez,EPFL,Switzerland,quantum computing,1996
+677,Mina Martinez,University of Chicago,USA,quantum computing,2009
+678,Mina Brown,ETH Zurich,Switzerland,computational materials,2021
+679,Owen Martin 3,Caltech,USA,condensed matter theory,2022
+680,Grace King,Indian Institute of Technology Bombay,India,statistical physics,2007
+681,Leo Allen 2,Caltech,USA,materials science,2023
+682,Lucas Kim,University of California Berkeley,USA,computational materials,2019
+683,Nina Green 2,Indian Institute of Technology Bombay,India,statistical physics,2018
+684,Chloe Clark 2,University of Oxford,UK,statistical physics,2012
+685,Mina Lee,CNRS Paris,France,quantum materials,2002
+686,Sara Mitchell 2,Sorbonne University,France,materials science,2004
+687,Owen Thomas 2,University of São Paulo,Brazil,statistical physics,2009
+688,Isabella Wilson 2,Caltech,USA,condensed matter theory,2018
+689,Lucas Mitchell,Imperial College London,UK,statistical physics,2014
+690,Daniel Chen,University of Toronto,Canada,quantum computing,2005
+691,Luca Martin,Indian Institute of Technology Bombay,India,quantum computing,2008
+692,Nina Kim 2,National University of Singapore,Singapore,quantum materials,1997
+693,Grace Young,Peking University,China,materials science,2010
+694,Ravi Turner,University of Chicago,USA,nonequilibrium dynamics,1996
+695,Noah Lopez,MIT,USA,computational materials,2014
+696,Aisha Moore 2,Kyoto University,Japan,quantum computing,2018
+697,Zoe Thomas 2,EPFL,Switzerland,nonequilibrium dynamics,2017
+698,Sofia Clark 3,Indian Institute of Technology Bombay,India,quantum computing,2016
+699,Mateo Clark,University of British Columbia,Canada,quantum computing,2016
+700,Mina Lee 2,University of Chicago,USA,computational materials,2018
+701,Emma Turner,Shanghai Jiao Tong University,China,computational materials,1998
+702,Maya Hill,A*STAR,Singapore,statistical physics,2024
+703,Sofia Flores 2,Harvard University,USA,condensed matter theory,2024
+704,Hannah Thomas,Tsinghua University,China,condensed matter theory,1999
+705,Sofia Perez,Harvard University,USA,nonequilibrium dynamics,2012
+706,Hannah Nguyen,University of Chicago,USA,quantum materials,2002
+707,Priya Johnson,Caltech,USA,statistical physics,2014
+708,Nora Young 3,National University of Singapore,Singapore,nonequilibrium dynamics,2008
+709,Hannah King,University of California Berkeley,USA,quantum computing,1998
+710,Lucas Mitchell 2,Harvard University,USA,quantum computing,2004
+711,Ethan Thomas 2,KTH Royal Institute of Technology,Sweden,computational materials,2010
+712,Mila Nguyen,Tsinghua University,China,condensed matter theory,1996
+713,Noah Hill 3,University of Toronto,Canada,statistical physics,2005
+714,Hiro Thomas,Technical University of Munich,Germany,quantum materials,1996
+715,Hiro Wright,EPFL,Switzerland,statistical physics,2006
+716,Ravi Allen,KTH Royal Institute of Technology,Sweden,statistical physics,1998
+717,Olivia Hill,Sorbonne University,France,condensed matter theory,2021
+718,Camila Wang,University of Toronto,Canada,computational materials,2013
+719,Lucas Torres,Indian Institute of Technology Bombay,India,quantum materials,1996
+720,Sofia Martinez,University of Chicago,USA,quantum materials,2006
+721,Maya Moore 2,University of Tokyo,Japan,quantum computing,2007
+722,Chloe King 2,MIT,USA,machine learning for science,2014
+723,Daniel Wilson,Peking University,China,machine learning for science,2016
+724,Leo Hall,Princeton University,USA,quantum materials,2006
+725,Aisha Kumar,Caltech,USA,condensed matter theory,2013
+726,Mina Thomas 2,MIT,USA,quantum computing,2005
+727,Leo Nguyen 4,University of Copenhagen,Denmark,quantum materials,2011
+728,Olivia Kim,CNRS Paris,France,quantum computing,2012
+729,Noah Kim,ETH Zurich,Switzerland,materials science,1997
+730,Kai Wang,Technical University of Munich,Germany,computational materials,2008
+731,David Johnson 3,Imperial College London,UK,computational materials,2020
+732,Avery Mitchell 2,Stanford University,USA,quantum materials,2000
+733,Ravi Carter 2,A*STAR,Singapore,computational materials,2010
+734,Jun Young,University of British Columbia,Canada,machine learning for science,2004
+735,Olivia Flores,Technical University of Munich,Germany,quantum materials,1998
+736,Arjun Young,Indian Institute of Science,India,computational materials,2007
+737,Arjun Kumar,Australian National University,Australia,materials science,1999
+738,Owen Nguyen 2,Kyoto University,Japan,computational materials,2015
+739,Priya Turner,Shanghai Jiao Tong University,China,statistical physics,2013
+740,Nina Johnson 3,University of Oxford,UK,materials science,2000
+741,Lena Patel 2,National University of Singapore,Singapore,machine learning for science,2010
+742,Emma Kumar,University of São Paulo,Brazil,machine learning for science,1996
+743,Elena Nguyen,National University of Singapore,Singapore,statistical physics,2011
+744,Ethan Kim,MIT,USA,quantum computing,2005
+745,Luca Wright,KAIST,South Korea,condensed matter theory,2022
+746,Avery Nguyen,Caltech,USA,nonequilibrium dynamics,2013
+747,Zoe Johnson 2,Harvard University,USA,quantum computing,2000
+748,Priya Anderson,Peking University,China,quantum materials,2018
+749,Camila Thomas 3,Technical University of Munich,Germany,nonequilibrium dynamics,2005
+750,Sara Clark,Harvard University,USA,quantum materials,2014
+751,Iris Flores,University of Copenhagen,Denmark,nonequilibrium dynamics,1996
+752,Mila Hill 2,University of Cambridge,UK,quantum materials,1999
+753,Elena Roberts 2,Sorbonne University,France,machine learning for science,2001
+754,Luca Hernandez,Harvard University,USA,condensed matter theory,2024
+755,Camila Green,CNRS Paris,France,nonequilibrium dynamics,2014
+756,Avery Young 3,MIT,USA,materials science,2001
+757,Zoe King,University of Melbourne,Australia,quantum computing,1998
+758,Nora Anderson,ETH Zurich,Switzerland,machine learning for science,2006
+759,Avery Martin,University of Oxford,UK,statistical physics,2016
+760,Hannah Anderson,University of Tokyo,Japan,materials science,2011
+761,Grace Tanaka,University of Melbourne,Australia,statistical physics,2020
+762,Yusuf Wang,University of Cambridge,UK,quantum materials,2008
+763,Aisha Kumar 2,Harvard University,USA,materials science,2016
+764,Leo Allen 3,Indian Institute of Technology Bombay,India,materials science,2021
+765,Mateo Scott,Caltech,USA,condensed matter theory,2023
+766,Aisha Lopez,Tsinghua University,China,nonequilibrium dynamics,2004
+767,Iris Nelson 2,Kyoto University,Japan,quantum materials,2001
+768,Chloe Green 2,A*STAR,Singapore,computational materials,2017
+769,Ravi Perez,Caltech,USA,nonequilibrium dynamics,2001
+770,Ethan Hall,Princeton University,USA,statistical physics,2024
+771,Emma Turner 2,University of Barcelona,Spain,machine learning for science,2009
+772,Mila King 2,EPFL,Switzerland,quantum materials,2004
+773,Avery Singh,University of São Paulo,Brazil,materials science,2013
+774,Iris Allen,Australian National University,Australia,machine learning for science,2007
+775,Noah Green,University of British Columbia,Canada,materials science,2002
+776,Iris Wright,Indian Institute of Technology Bombay,India,condensed matter theory,2019
+777,Sofia Tanaka,University of Cambridge,UK,quantum materials,2016
+778,Mina Allen,Indian Institute of Technology Bombay,India,condensed matter theory,2008
+779,Grace Singh 2,University of Tokyo,Japan,condensed matter theory,2021
+780,Mateo Green,Shanghai Jiao Tong University,China,machine learning for science,1998
+781,Hiro Lee,University of Copenhagen,Denmark,nonequilibrium dynamics,2002
+782,Luca Wright 2,University of Chicago,USA,quantum materials,2003
+783,Daniel Wang,EPFL,Switzerland,quantum materials,2003
+784,Yuna Adams,Harvard University,USA,nonequilibrium dynamics,2009
+785,Maya Scott,EPFL,Switzerland,quantum materials,1999
+786,Ananya Roberts 2,Shanghai Jiao Tong University,China,machine learning for science,1996
+787,Grace Green,University of Cambridge,UK,computational materials,2024
+788,Yuna Singh,A*STAR,Singapore,statistical physics,2022
+789,Sara Johnson,Technical University of Munich,Germany,quantum computing,2009
+790,Chloe Anderson 2,Indian Institute of Science,India,computational materials,1998
+791,Leo Kumar,Kyoto University,Japan,quantum computing,2020
+792,Lucas Baker,Sorbonne University,France,nonequilibrium dynamics,1996
+793,Leo Adams,Kyoto University,Japan,materials science,2001
+794,Avery Nguyen 2,University of São Paulo,Brazil,statistical physics,1998
+795,Maya Wright 2,Imperial College London,UK,quantum computing,2023
+796,Ravi Lee,Shanghai Jiao Tong University,China,machine learning for science,2020
+797,Ethan Hall 2,University of Toronto,Canada,machine learning for science,2008
+798,Iris Moore,Technical University of Munich,Germany,quantum computing,2018
+799,Maya Chen,University of Barcelona,Spain,nonequilibrium dynamics,2000
+800,Camila Anderson 2,University of Oxford,UK,nonequilibrium dynamics,2012
+801,Hannah Turner 2,KTH Royal Institute of Technology,Sweden,machine learning for science,1999
+802,Maya Brown,Shanghai Jiao Tong University,China,machine learning for science,1998
+803,Priya Flores 2,MIT,USA,quantum computing,2019
+804,Ananya Flores 2,EPFL,Switzerland,materials science,2020
+805,Arjun Tanaka 2,University of São Paulo,Brazil,machine learning for science,2012
+806,Elena Wilson,Sorbonne University,France,nonequilibrium dynamics,2018
+807,Wei Torres,University of Cambridge,UK,computational materials,2007
+808,Lucas Roberts 2,University of Copenhagen,Denmark,quantum computing,2019
+809,Daniel Adams 3,University of Copenhagen,Denmark,statistical physics,2006
+810,Ari Moore,University of Copenhagen,Denmark,quantum computing,2011
+811,Ananya Patel,University of São Paulo,Brazil,statistical physics,2023
+812,Olivia Martin 3,Shanghai Jiao Tong University,China,statistical physics,1996
+813,Ravi Nguyen 3,University of California Berkeley,USA,machine learning for science,2000
+814,Ravi Brown,CNRS Paris,France,quantum materials,1999
+815,Leo King 3,Sorbonne University,France,machine learning for science,2012
+816,Yusuf Flores 2,University of São Paulo,Brazil,statistical physics,2012
+817,Hannah Thomas 2,KAIST,South Korea,statistical physics,2009
+818,Aisha Chen,University of Toronto,Canada,machine learning for science,1997
+819,Lena Lopez,University of Oxford,UK,computational materials,2002
+820,Iris Hall,Stanford University,USA,machine learning for science,1996
+821,Hannah Carter,Tsinghua University,China,nonequilibrium dynamics,2002
+822,Mila Nelson 2,Tsinghua University,China,quantum computing,2002
+823,Noah Smith,Imperial College London,UK,computational materials,2008
+824,Kai Anderson,University of Chicago,USA,quantum materials,2012
+825,Yuna Martin 2,Caltech,USA,condensed matter theory,2015
+826,Isabella Lee,University of Copenhagen,Denmark,statistical physics,2005
+827,Sofia Mitchell,A*STAR,Singapore,condensed matter theory,2019
+828,Arjun Wilson,Harvard University,USA,quantum materials,2002
+829,David Tanaka,Princeton University,USA,computational materials,1998
+830,Nina Singh,Indian Institute of Science,India,nonequilibrium dynamics,2006
+831,Priya Garcia,University of Chicago,USA,condensed matter theory,2004
+832,Ethan Chen,University of Melbourne,Australia,quantum computing,1999
+833,Grace Green 2,University of Chicago,USA,quantum materials,2001
+834,Owen Young,University of California Berkeley,USA,condensed matter theory,2014
+835,Luca Flores,University of Oxford,UK,materials science,1998
+836,Aisha Young,University of California Berkeley,USA,machine learning for science,2024
+837,Sara Turner,University of Toronto,Canada,nonequilibrium dynamics,2021
+838,Ethan Lopez,University of Chicago,USA,quantum computing,2008
+839,Camila Johnson 2,Max Planck Institute for Solid State Research,Germany,materials science,1999
+840,Noah Wang,Australian National University,Australia,nonequilibrium dynamics,2012
+841,Daniel Turner 2,CNRS Paris,France,condensed matter theory,2009
+842,Iris Wang,KTH Royal Institute of Technology,Sweden,computational materials,2019
+843,Wei Torres 2,National University of Singapore,Singapore,computational materials,2000
+844,Nora Young 4,Indian Institute of Technology Bombay,India,statistical physics,2017
+845,Noah Tanaka,KTH Royal Institute of Technology,Sweden,nonequilibrium dynamics,2017
+846,Sofia Wang 2,Princeton University,USA,quantum materials,2016
+847,Chloe Hernandez 4,University of Toronto,Canada,machine learning for science,2003
+848,Lena Kim,Australian National University,Australia,condensed matter theory,2019
+849,Mateo Singh 2,Indian Institute of Technology Bombay,India,machine learning for science,2017
+850,Jun Garcia,Shanghai Jiao Tong University,China,nonequilibrium dynamics,2023
+851,Luca Turner 2,University of Cambridge,UK,quantum computing,1996
+852,Maya Singh 3,Sorbonne University,France,condensed matter theory,2019
+853,Sofia Wright 2,Sorbonne University,France,condensed matter theory,1996
+854,Hiro Clark 2,University of Chicago,USA,condensed matter theory,2006
+855,Noah Wilson,Peking University,China,machine learning for science,1999
+856,Daniel Lee,Technical University of Munich,Germany,nonequilibrium dynamics,2007
+857,Noah Mitchell 3,University of Cambridge,UK,condensed matter theory,2002
+858,Grace Martin,Princeton University,USA,condensed matter theory,2002
+859,Hannah Wright,University of São Paulo,Brazil,machine learning for science,2001
+860,Camila Chen,Imperial College London,UK,computational materials,2021
+861,Kai Smith,National University of Singapore,Singapore,quantum computing,2010
+862,Elena Hernandez 2,Tsinghua University,China,materials science,2001
+863,Yuna Scott 2,Peking University,China,machine learning for science,2000
+864,Noah Wright,Max Planck Institute for Solid State Research,Germany,quantum computing,1999
+865,Ananya Brown,Delft University of Technology,Netherlands,statistical physics,2020
+866,Olivia Adams,Kyoto University,Japan,quantum computing,2004
+867,Yusuf Turner,Stanford University,USA,nonequilibrium dynamics,1998
+868,Leo Wang,MIT,USA,machine learning for science,2015
+869,Ananya Lee 2,Imperial College London,UK,quantum materials,2016
+870,Zoe King 2,University of California Berkeley,USA,quantum materials,2024
+871,Ravi Thomas,Harvard University,USA,statistical physics,2013
+872,Mina Perez 2,Imperial College London,UK,machine learning for science,2018
+873,Mina Baker 2,National University of Singapore,Singapore,nonequilibrium dynamics,2001
+874,Zoe King 3,National University of Singapore,Singapore,quantum computing,1998
+875,Hiro Wang,Technical University of Munich,Germany,condensed matter theory,2018
+876,Priya Thomas 2,KAIST,South Korea,computational materials,2009
+877,Sofia Brown,Indian Institute of Science,India,materials science,2010
+878,Ananya Roberts 3,KAIST,South Korea,nonequilibrium dynamics,2024
+879,Nora King,MIT,USA,quantum computing,2010
+880,Yusuf Garcia,University of São Paulo,Brazil,materials science,2001
+881,Grace Nguyen,University of California Berkeley,USA,statistical physics,2008
+882,Lena Turner,University of Toronto,Canada,statistical physics,2017
+883,Yusuf Allen,Australian National University,Australia,materials science,2016
+884,Ethan Moore,Kyoto University,Japan,quantum computing,2006
+885,Hannah Flores 2,Delft University of Technology,Netherlands,statistical physics,2015
+886,Owen Hall,University of British Columbia,Canada,quantum computing,2001
+887,Camila Hernandez 2,University of Chicago,USA,nonequilibrium dynamics,2009
+888,Jun Adams 2,University of California Berkeley,USA,machine learning for science,2012
+889,Wei Patel 2,Indian Institute of Technology Bombay,India,statistical physics,2009
+890,Maya Singh 4,EPFL,Switzerland,machine learning for science,2019
+891,Avery Moore,CNRS Paris,France,machine learning for science,2010
+892,Emma Nguyen,Seoul National University,South Korea,materials science,2007
+893,Hiro Wilson,National University of Singapore,Singapore,quantum computing,2019
+894,Emma Thomas,University of São Paulo,Brazil,nonequilibrium dynamics,2003
+895,Nora Garcia,Peking University,China,condensed matter theory,2010
+896,Olivia King 2,Max Planck Institute for Solid State Research,Germany,materials science,2001
+897,Maya Brown 2,Imperial College London,UK,machine learning for science,2016
+898,Mina Hall,Delft University of Technology,Netherlands,condensed matter theory,1998
+899,Yuna Perez,Caltech,USA,quantum materials,2007
+900,Mina Nguyen,CNRS Paris,France,condensed matter theory,2011
+901,Lucas Flores 2,Seoul National University,South Korea,nonequilibrium dynamics,2020
+902,Ravi King,A*STAR,Singapore,statistical physics,2024
+903,Jun Young 2,University of British Columbia,Canada,computational materials,2011
+904,Ananya Wang,Indian Institute of Science,India,computational materials,1997
+905,Aisha Hall,Stanford University,USA,quantum computing,2002
+906,David Roberts,University of Chicago,USA,quantum computing,1999
+907,Leo Nelson,University of California Berkeley,USA,condensed matter theory,2018
+908,Owen Garcia,A*STAR,Singapore,computational materials,2001
+909,Hiro Carter,Kyoto University,Japan,quantum computing,2015
+910,Ravi Kumar,National University of Singapore,Singapore,quantum computing,2022
+911,Ethan Turner,Imperial College London,UK,quantum computing,2005
+912,Maya Nelson,University of Tokyo,Japan,nonequilibrium dynamics,2010
+913,Ananya Johnson,University of Melbourne,Australia,nonequilibrium dynamics,2004
+914,David Johnson 4,EPFL,Switzerland,quantum materials,2008
+915,Noah Kumar,University of São Paulo,Brazil,statistical physics,1997
+916,Daniel Kim,Caltech,USA,computational materials,2014
+917,Yuna Martinez,Princeton University,USA,materials science,2012
+918,Ethan Scott 2,Tsinghua University,China,condensed matter theory,1997
+919,Grace Smith 3,University of Barcelona,Spain,statistical physics,2014
+920,Mateo Carter,Peking University,China,condensed matter theory,2004
+921,Nora Singh 2,Sorbonne University,France,materials science,2014
+922,Zoe Allen,National University of Singapore,Singapore,quantum computing,2023
+923,Chloe Anderson 3,Stanford University,USA,machine learning for science,2003
+924,Ari Wright,Sorbonne University,France,materials science,2019
+925,Priya Garcia 2,Peking University,China,quantum materials,2022
+926,Camila Nelson,University of Tokyo,Japan,quantum computing,2003
+927,Luca Hall 3,KAIST,South Korea,materials science,2023
+928,Isabella Roberts 2,University of Oxford,UK,materials science,2002
+929,Kai Scott 2,University of California Berkeley,USA,computational materials,2007
+930,Chloe Hill,University of Cambridge,UK,machine learning for science,2001
+931,David Nguyen,EPFL,Switzerland,nonequilibrium dynamics,2008
+932,Grace Flores,Kyoto University,Japan,materials science,1996
+933,Ethan Green,KTH Royal Institute of Technology,Sweden,statistical physics,2000
+934,Lucas Young 2,Indian Institute of Science,India,computational materials,2019
+935,Sara Nguyen,A*STAR,Singapore,machine learning for science,2005
+936,Maya Anderson,University of Cambridge,UK,nonequilibrium dynamics,2010
+937,Olivia Garcia 2,Princeton University,USA,materials science,2017
+938,Grace Martinez 2,Delft University of Technology,Netherlands,materials science,2010
+939,Mila Garcia,Caltech,USA,condensed matter theory,1999
+940,Camila Flores,National University of Singapore,Singapore,quantum materials,2022
+941,Leo Clark,Shanghai Jiao Tong University,China,machine learning for science,2002
+942,Lucas Patel,University of Barcelona,Spain,condensed matter theory,2023
+943,Lucas Martin,KTH Royal Institute of Technology,Sweden,machine learning for science,2005
+944,Yuna Chen,Delft University of Technology,Netherlands,machine learning for science,2012
+945,Ravi Young 2,Technical University of Munich,Germany,quantum computing,1999
+946,Kai Moore 2,MIT,USA,machine learning for science,2014
+947,Leo Lee 2,University of California Berkeley,USA,quantum computing,2010
+948,Wei Kumar 2,Shanghai Jiao Tong University,China,computational materials,2004
+949,David Mitchell 2,University of Oxford,UK,quantum materials,2011
+950,Elena Smith,Seoul National University,South Korea,materials science,2004
+951,Noah Hall 2,Kyoto University,Japan,computational materials,2008
+952,Yuna Young 3,Indian Institute of Technology Bombay,India,condensed matter theory,2001
+953,Ravi Turner 2,MIT,USA,condensed matter theory,2018
+954,Mina Singh,Delft University of Technology,Netherlands,statistical physics,2008
+955,Hannah Smith 2,University of Cambridge,UK,quantum materials,2003
+956,Mila Perez 2,University of British Columbia,Canada,machine learning for science,2015
+957,Noah Young 2,Peking University,China,condensed matter theory,1997
+958,Sofia Torres 2,University of Oxford,UK,quantum computing,1997
+959,Daniel Kumar 2,Kyoto University,Japan,computational materials,2022
+960,Kai Kumar 3,KAIST,South Korea,quantum computing,2006
+961,Wei Garcia 3,University of Chicago,USA,quantum materials,1998
+962,Noah Adams,Princeton University,USA,materials science,2008
+963,Jun Singh,Max Planck Institute for Solid State Research,Germany,nonequilibrium dynamics,2017
+964,Nina Thomas,Delft University of Technology,Netherlands,computational materials,2020
+965,Maya Adams,MIT,USA,computational materials,2016
+966,Luca Turner 3,Shanghai Jiao Tong University,China,nonequilibrium dynamics,2006
+967,Wei Martinez,KTH Royal Institute of Technology,Sweden,machine learning for science,2013
+968,Zoe Nelson 3,MIT,USA,computational materials,1996
+969,Sara Anderson,Sorbonne University,France,computational materials,2020
+970,Mila Martin,Caltech,USA,condensed matter theory,1996
+971,Zoe Hernandez 2,CNRS Paris,France,condensed matter theory,2011
+972,Leo Garcia,Tsinghua University,China,nonequilibrium dynamics,2010
+973,Aisha Torres 2,Caltech,USA,condensed matter theory,2017
+974,Ananya Martin 2,Sorbonne University,France,statistical physics,2009
+975,Daniel Green 2,University of Toronto,Canada,materials science,2024
+976,Luca Lee,Princeton University,USA,statistical physics,1999
+977,Emma Moore,Sorbonne University,France,materials science,2020
+978,Wei Hill,Delft University of Technology,Netherlands,nonequilibrium dynamics,2019
+979,Lena Baker 2,University of Chicago,USA,quantum computing,2012
+980,Jun Scott,University of California Berkeley,USA,computational materials,2004
+981,Hannah Young,Australian National University,Australia,computational materials,1996
+982,Aisha Lee 2,Imperial College London,UK,computational materials,1998
+983,Hiro Smith 2,University of São Paulo,Brazil,nonequilibrium dynamics,2004
+984,Emma Hall 2,Indian Institute of Technology Bombay,India,statistical physics,2005
+985,Aisha Scott 2,National University of Singapore,Singapore,statistical physics,2001
+986,Daniel Flores 2,University of Cambridge,UK,machine learning for science,2013
+987,Mina Martin,EPFL,Switzerland,machine learning for science,2009
+988,Mila Baker,Caltech,USA,condensed matter theory,2014
+989,Iris Martin,EPFL,Switzerland,condensed matter theory,1998
+990,Luca Smith,Kyoto University,Japan,condensed matter theory,2018
+991,Luca King,EPFL,Switzerland,quantum computing,2003
+992,Mila Kumar 3,Tsinghua University,China,materials science,1996
+993,Hannah Mitchell,University of Melbourne,Australia,computational materials,2003
+994,Mina Roberts,University of Cambridge,UK,materials science,2000
+995,Sara Chen,Stanford University,USA,machine learning for science,2018
+996,Sofia Allen,ETH Zurich,Switzerland,nonequilibrium dynamics,2005
+997,Mateo Garcia 2,Princeton University,USA,condensed matter theory,2017
+998,Jun Brown,KTH Royal Institute of Technology,Sweden,quantum computing,2011
+999,Noah Martinez,ETH Zurich,Switzerland,quantum materials,2013
+1000,Jun Green,University of California Berkeley,USA,quantum computing,2008
+1001,Sofia Nelson 2,Shanghai Jiao Tong University,China,nonequilibrium dynamics,2020
+1002,Lucas Young 3,University of Copenhagen,Denmark,computational materials,1996
+1003,Ananya Garcia,University of Oxford,UK,statistical physics,2005
+1004,Ethan Wang 2,MIT,USA,quantum computing,2004
+1005,Grace Nelson,Seoul National University,South Korea,quantum computing,2020
+1006,David Scott,Indian Institute of Science,India,materials science,2001
+1007,Hiro Roberts 2,Stanford University,USA,nonequilibrium dynamics,2008
+1008,Yuna Chen 2,Sorbonne University,France,quantum computing,2019
+1009,Priya Allen,Sorbonne University,France,machine learning for science,2009
+1010,Mina Martin 2,University of Melbourne,Australia,computational materials,2008
+1011,Elena Hernandez 3,Caltech,USA,machine learning for science,2023
+1012,Mina Nguyen 2,National University of Singapore,Singapore,statistical physics,2011
+1013,Chloe Brown,Stanford University,USA,computational materials,2016
+1014,Camila Johnson 3,Imperial College London,UK,computational materials,2015
+1015,Camila Hill,Princeton University,USA,statistical physics,2001
+1016,Aisha Hill,Shanghai Jiao Tong University,China,computational materials,1998
+1017,Iris Wilson,University of Tokyo,Japan,quantum materials,2006
+1018,Chloe King 3,KAIST,South Korea,computational materials,2011
+1019,Hiro Anderson,University of Oxford,UK,machine learning for science,2015
+1020,Emma Baker 2,EPFL,Switzerland,machine learning for science,2004
+1021,Noah King 3,Technical University of Munich,Germany,nonequilibrium dynamics,2020
+1022,Luca Hernandez 2,Seoul National University,South Korea,condensed matter theory,2007
+1023,Avery Nelson,CNRS Paris,France,materials science,2003
+1024,David Smith,University of Chicago,USA,condensed matter theory,2024
+1025,Daniel Wilson 2,Australian National University,Australia,nonequilibrium dynamics,1999
+1026,Kai Hall 2,University of Cambridge,UK,statistical physics,2001
+1027,Owen Moore,EPFL,Switzerland,machine learning for science,2021
+1028,Avery Young 4,Technical University of Munich,Germany,machine learning for science,2012
+1029,Nora Moore,Imperial College London,UK,machine learning for science,2012
+1030,Noah Nelson 3,MIT,USA,quantum computing,2006
+1031,Lucas Roberts 3,University of Tokyo,Japan,quantum computing,2007
+1032,Mila Carter,Shanghai Jiao Tong University,China,machine learning for science,2018
+1033,Leo Hall 2,University of Copenhagen,Denmark,quantum materials,2020
+1034,Leo Martin,KTH Royal Institute of Technology,Sweden,quantum materials,2010
+1035,Luca Roberts,KTH Royal Institute of Technology,Sweden,statistical physics,2013
+1036,Iris Lopez,KAIST,South Korea,condensed matter theory,2024
+1037,Jun Scott 2,Sorbonne University,France,quantum materials,2024
+1038,Leo Nguyen 5,Indian Institute of Technology Bombay,India,machine learning for science,1998
+1039,Hannah Hill,Technical University of Munich,Germany,computational materials,2012
+1040,Nina Perez,University of São Paulo,Brazil,machine learning for science,2018
+1041,Daniel Perez 3,Caltech,USA,condensed matter theory,2001
+1042,Grace Moore,KAIST,South Korea,materials science,1998
+1043,Jun Brown 2,Harvard University,USA,condensed matter theory,2010
+1044,Sara Tanaka 2,University of California Berkeley,USA,nonequilibrium dynamics,2009
+1045,Mila Patel,ETH Zurich,Switzerland,computational materials,1997
+1046,Camila Mitchell,KAIST,South Korea,machine learning for science,2007
+1047,Kai Perez,Caltech,USA,materials science,2014
+1048,Grace Green 3,EPFL,Switzerland,condensed matter theory,2013
+1049,Nina Flores,Seoul National University,South Korea,quantum computing,2018
+1050,Olivia Young,CNRS Paris,France,materials science,2019
+1051,Arjun Hall,Indian Institute of Technology Bombay,India,statistical physics,2001
+1052,Ari Kumar 2,Stanford University,USA,statistical physics,2002
+1053,Grace Tanaka 2,Indian Institute of Technology Bombay,India,machine learning for science,2023
+1054,Isabella Perez,Max Planck Institute for Solid State Research,Germany,computational materials,2014
+1055,Emma Garcia 2,Technical University of Munich,Germany,condensed matter theory,2017
+1056,Zoe Patel 2,Princeton University,USA,nonequilibrium dynamics,2007
+1057,Luca King 2,National University of Singapore,Singapore,quantum computing,2001
+1058,Olivia Carter,Imperial College London,UK,machine learning for science,2010
+1059,Olivia Lopez 2,University of British Columbia,Canada,nonequilibrium dynamics,2023
+1060,Camila Nguyen 2,Peking University,China,condensed matter theory,2024
+1061,Maya Wang,University of British Columbia,Canada,computational materials,2013
+1062,Daniel Brown,ETH Zurich,Switzerland,materials science,2022
+1063,Jun Garcia 2,University of Barcelona,Spain,computational materials,1999
+1064,Chloe Brown 2,A*STAR,Singapore,statistical physics,2020
+1065,David Lopez 2,Stanford University,USA,condensed matter theory,2014
+1066,Leo Lee 3,University of California Berkeley,USA,quantum computing,2007
+1067,Zoe Kim,MIT,USA,machine learning for science,1998
+1068,Yusuf Thomas,University of Chicago,USA,statistical physics,2016
+1069,Lucas Perez 2,University of Cambridge,UK,quantum computing,2016
+1070,Daniel Patel,University of Copenhagen,Denmark,quantum materials,2011
+1071,Ravi Clark,Peking University,China,quantum materials,1999
+1072,Luca Moore 2,Stanford University,USA,quantum materials,2018
+1073,Grace Tanaka 3,Delft University of Technology,Netherlands,quantum computing,2021
+1074,Aisha Flores,A*STAR,Singapore,nonequilibrium dynamics,2009
+1075,Wei Carter,Peking University,China,condensed matter theory,2005
+1076,Mateo Anderson 2,Tsinghua University,China,condensed matter theory,2022
+1077,Mila Hall,Kyoto University,Japan,nonequilibrium dynamics,1997
+1078,Hiro Hall 2,University of Cambridge,UK,computational materials,2016
+1079,David Chen,University of British Columbia,Canada,computational materials,2010
+1080,Elena Anderson 3,National University of Singapore,Singapore,machine learning for science,2005
+1081,Ethan Mitchell,A*STAR,Singapore,quantum computing,2021
+1082,Daniel Adams 4,University of Toronto,Canada,machine learning for science,2006
+1083,Mina Johnson,Seoul National University,South Korea,quantum computing,2016
+1084,Lucas Nguyen 2,A*STAR,Singapore,statistical physics,2009
+1085,Aisha Smith,Harvard University,USA,nonequilibrium dynamics,1999
+1086,David Garcia,CNRS Paris,France,condensed matter theory,1996
+1087,Mateo Young 2,Indian Institute of Technology Bombay,India,quantum materials,2023
+1088,Kai Nguyen,Indian Institute of Science,India,computational materials,2002
+1089,Yuna Wright,Kyoto University,Japan,machine learning for science,2016
+1090,Hannah Nguyen 2,University of Chicago,USA,quantum materials,2021
+1091,Maya Patel 2,University of Toronto,Canada,quantum computing,2017
+1092,Chloe Carter,University of São Paulo,Brazil,materials science,2013
+1093,Yuna Lopez,Tsinghua University,China,nonequilibrium dynamics,2002
+1094,Sofia Flores 3,Harvard University,USA,quantum materials,2006
+1095,Hannah Smith 3,KAIST,South Korea,materials science,2018
+1096,Yuna Wang,University of Toronto,Canada,quantum computing,2015
+1097,Maya Garcia,Australian National University,Australia,materials science,2023
+1098,Chloe Martin,Delft University of Technology,Netherlands,materials science,2018
+1099,Ravi Wright 2,KAIST,South Korea,machine learning for science,1997
+1100,Elena Kumar,Shanghai Jiao Tong University,China,nonequilibrium dynamics,2018
+1101,Hannah Hernandez,Seoul National University,South Korea,machine learning for science,2023
+1102,Leo Green,Harvard University,USA,condensed matter theory,2007
+1103,Luca Carter,Harvard University,USA,condensed matter theory,1997
+1104,Sara Martin,University of Chicago,USA,quantum computing,1999
+1105,Maya Kim 2,University of California Berkeley,USA,computational materials,2015
+1106,Leo Green 2,Harvard University,USA,nonequilibrium dynamics,1997
+1107,Mateo Garcia 3,National University of Singapore,Singapore,quantum computing,2009
+1108,Wei Hill 2,Tsinghua University,China,statistical physics,2024
+1109,Leo Thomas 2,Delft University of Technology,Netherlands,nonequilibrium dynamics,2013
+1110,Hiro Lee 2,Princeton University,USA,statistical physics,2011
+1111,Camila Mitchell 2,Caltech,USA,materials science,2005
+1112,Zoe Brown 2,Stanford University,USA,quantum materials,2023
+1113,Owen Turner,Princeton University,USA,materials science,2002
+1114,Daniel Patel 2,Delft University of Technology,Netherlands,nonequilibrium dynamics,2016
+1115,Camila Brown,University of California Berkeley,USA,quantum materials,2004
+1116,Iris King,Princeton University,USA,statistical physics,2000
+1117,Ravi Wilson,Caltech,USA,quantum materials,2018
+1118,Mateo Wright,University of Chicago,USA,quantum materials,2003
+1119,Jun Allen,KTH Royal Institute of Technology,Sweden,statistical physics,1996
+1120,Nina Lee,Sorbonne University,France,nonequilibrium dynamics,2019
+1121,Yuna King 2,KAIST,South Korea,materials science,2023
+1122,Ravi Hernandez,University of Chicago,USA,quantum materials,2019
+1123,Grace Moore 2,Shanghai Jiao Tong University,China,computational materials,1999
+1124,Noah Adams 2,Technical University of Munich,Germany,computational materials,2015
+1125,Grace Baker,KAIST,South Korea,machine learning for science,2017
+1126,Hiro Singh 3,Sorbonne University,France,quantum computing,2016
+1127,Leo Torres,Shanghai Jiao Tong University,China,computational materials,2015
+1128,Hannah Mitchell 2,MIT,USA,materials science,2013
+1129,Luca Nguyen 2,KAIST,South Korea,machine learning for science,1999
+1130,Mateo Clark 2,KTH Royal Institute of Technology,Sweden,machine learning for science,2012
+1131,Sofia Anderson,Sorbonne University,France,nonequilibrium dynamics,2001
+1132,Ananya Martin 3,Indian Institute of Science,India,computational materials,2023
+1133,Zoe Torres 2,Indian Institute of Science,India,computational materials,2003
+1134,Ananya Hill,Seoul National University,South Korea,materials science,2004
+1135,Wei Thomas,University of Toronto,Canada,nonequilibrium dynamics,2020
+1136,Luca Johnson,Tsinghua University,China,statistical physics,2024
+1137,Hiro Hall 3,MIT,USA,materials science,2004
+1138,Lucas Carter,University of British Columbia,Canada,machine learning for science,2010
+1139,Wei Scott,Sorbonne University,France,statistical physics,1999
+1140,Arjun Martinez,Sorbonne University,France,statistical physics,2019
+1141,Ari Torres,KTH Royal Institute of Technology,Sweden,computational materials,2016
+1142,Ananya Hall 2,MIT,USA,nonequilibrium dynamics,2019
+1143,Jun Clark,Technical University of Munich,Germany,machine learning for science,2023
+1144,Ravi Scott 2,University of Cambridge,UK,machine learning for science,1999
+1145,Chloe Martinez,CNRS Paris,France,condensed matter theory,1997
+1146,Daniel Garcia,Indian Institute of Science,India,machine learning for science,2014
+1147,Arjun Tanaka 3,Stanford University,USA,quantum computing,2021
+1148,David Green,Princeton University,USA,statistical physics,2008
+1149,David Young,University of Chicago,USA,nonequilibrium dynamics,2017
+1150,Lucas Patel 2,University of Barcelona,Spain,statistical physics,2022
+1151,David Martin 2,University of Chicago,USA,quantum materials,2012
+1152,Luca Roberts 2,MIT,USA,machine learning for science,2013
+1153,Wei Scott 2,University of British Columbia,Canada,statistical physics,2017
+1154,Emma Garcia 3,Tsinghua University,China,quantum materials,2012
+1155,Kai Wilson,Shanghai Jiao Tong University,China,quantum computing,2004
+1156,Luca Smith 2,Seoul National University,South Korea,materials science,2022
+1157,Maya Green 2,Technical University of Munich,Germany,nonequilibrium dynamics,2014
+1158,Elena Smith 2,ETH Zurich,Switzerland,materials science,2009
+1159,Olivia Perez,University of Cambridge,UK,quantum materials,1996
+1160,Ravi Turner 3,National University of Singapore,Singapore,quantum materials,2004
+1161,Hannah Wang,Shanghai Jiao Tong University,China,quantum computing,2007
+1162,Luca Carter 2,Indian Institute of Science,India,materials science,2013
+1163,Leo Young,University of Barcelona,Spain,nonequilibrium dynamics,2004
+1164,Daniel Kim 2,Sorbonne University,France,quantum computing,1999
+1165,Owen Mitchell 2,Indian Institute of Technology Bombay,India,quantum computing,2019
+1166,Kai Hall 3,University of Melbourne,Australia,nonequilibrium dynamics,2006
+1167,Lena Scott 3,University of São Paulo,Brazil,machine learning for science,2007
+1168,Sofia Baker 2,Technical University of Munich,Germany,condensed matter theory,2001
+1169,Wei Wilson,Max Planck Institute for Solid State Research,Germany,machine learning for science,2018
+1170,Sofia Thomas,KAIST,South Korea,quantum computing,2011
+1171,Nora Thomas,Indian Institute of Science,India,condensed matter theory,2009
+1172,Yusuf Garcia 2,A*STAR,Singapore,quantum materials,2013
+1173,Grace Martinez 3,Max Planck Institute for Solid State Research,Germany,nonequilibrium dynamics,1998
+1174,Mila Flores,University of Copenhagen,Denmark,statistical physics,2000
+1175,Priya Lopez,University of Copenhagen,Denmark,materials science,2002
+1176,Lena Adams,University of Oxford,UK,materials science,2011
+1177,Luca Clark 2,Princeton University,USA,quantum materials,2001
+1178,Owen Perez 2,Technical University of Munich,Germany,materials science,2015
+1179,Ethan Scott 3,Peking University,China,condensed matter theory,2014
+1180,Noah Hernandez,University of Copenhagen,Denmark,condensed matter theory,2021
+1181,Nina Wang,KAIST,South Korea,quantum materials,2001
+1182,Ethan Brown,University of Barcelona,Spain,nonequilibrium dynamics,2004
+1183,Yusuf Brown 2,Sorbonne University,France,materials science,1998
+1184,Zoe Roberts 2,University of Chicago,USA,materials science,2005
+1185,Lucas Carter 2,Harvard University,USA,condensed matter theory,2023
+1186,Luca Nguyen 3,National University of Singapore,Singapore,condensed matter theory,2006
+1187,Nora Mitchell,Sorbonne University,France,statistical physics,1999
+1188,Yusuf Wright,Indian Institute of Science,India,machine learning for science,2022
+1189,Ananya Nelson 3,Australian National University,Australia,quantum computing,2008
+1190,Mateo Moore 2,Max Planck Institute for Solid State Research,Germany,condensed matter theory,2001
+1191,Arjun Brown,Kyoto University,Japan,quantum computing,2005
+1192,Camila Roberts,EPFL,Switzerland,condensed matter theory,2021
+1193,Luca Martin 2,Indian Institute of Technology Bombay,India,nonequilibrium dynamics,2022
+1194,Owen Carter,Indian Institute of Technology Bombay,India,nonequilibrium dynamics,1999
+1195,Arjun Mitchell,KTH Royal Institute of Technology,Sweden,computational materials,2011
+1196,Maya Clark,Imperial College London,UK,condensed matter theory,2013
+1197,Ananya Hill 2,Peking University,China,condensed matter theory,2019
+1198,Ravi Mitchell 2,University of Copenhagen,Denmark,machine learning for science,1996
+1199,Nina Hernandez 2,Indian Institute of Technology Bombay,India,statistical physics,2009
+1200,Jun Singh 2,KTH Royal Institute of Technology,Sweden,nonequilibrium dynamics,2017
+1201,Ethan Singh,University of Chicago,USA,nonequilibrium dynamics,2011
+1202,Lucas Turner 2,EPFL,Switzerland,computational materials,2013
+1203,Priya Young,Harvard University,USA,nonequilibrium dynamics,2007
+1204,Ethan Carter,Harvard University,USA,quantum materials,2021
+1205,Ari Wilson,University of Toronto,Canada,quantum computing,1999
+1206,Arjun Smith 2,Seoul National University,South Korea,materials science,2006
+1207,Hiro Carter 2,National University of Singapore,Singapore,computational materials,2008
+1208,Sara Turner 2,University of California Berkeley,USA,statistical physics,2014
+1209,Zoe Garcia 2,Caltech,USA,nonequilibrium dynamics,1998
+1210,Elena Singh 2,A*STAR,Singapore,nonequilibrium dynamics,1999
+1211,Avery Martin 2,ETH Zurich,Switzerland,quantum computing,2018
+1212,Avery Anderson,Max Planck Institute for Solid State Research,Germany,materials science,2007
+1213,Lena Wang 2,Indian Institute of Technology Bombay,India,machine learning for science,1998
+1214,Kai Martin,University of British Columbia,Canada,condensed matter theory,2005
+1215,Emma Lee 2,Technical University of Munich,Germany,quantum computing,2000
+1216,Aisha Clark,Tsinghua University,China,quantum computing,2019
+1217,Zoe Lopez,Technical University of Munich,Germany,quantum computing,2022
+1218,Arjun Flores,University of Oxford,UK,computational materials,2009
+1219,Nina King 2,Harvard University,USA,computational materials,2005
+1220,Grace Clark,CNRS Paris,France,quantum materials,1996
+1221,Nina Flores 2,University of Tokyo,Japan,materials science,1997
+1222,Isabella Thomas 2,University of Melbourne,Australia,computational materials,2022
+1223,Grace Patel,KAIST,South Korea,nonequilibrium dynamics,2010
+1224,Luca Johnson 2,KAIST,South Korea,condensed matter theory,2022
+1225,Yusuf Johnson,KTH Royal Institute of Technology,Sweden,statistical physics,2010
+1226,Grace Martinez 4,Kyoto University,Japan,computational materials,2014
+1227,Avery Young 5,University of Melbourne,Australia,nonequilibrium dynamics,2016
+1228,Grace Smith 4,University of São Paulo,Brazil,quantum materials,2005
+1229,Zoe Clark,CNRS Paris,France,computational materials,2016
+1230,Jun Garcia 3,University of Cambridge,UK,machine learning for science,2013
+1231,Aisha Scott 3,National University of Singapore,Singapore,condensed matter theory,2003
+1232,Hannah Martin,Caltech,USA,quantum materials,2018
+1233,Daniel Nguyen,CNRS Paris,France,quantum materials,2010
+1234,Ananya Hill 3,University of California Berkeley,USA,quantum computing,2011
+1235,Ethan Lee,ETH Zurich,Switzerland,statistical physics,2003
+1236,Priya Chen,KAIST,South Korea,quantum materials,2017
+1237,Owen Roberts,University of Cambridge,UK,materials science,2009
+1238,Arjun Kumar 2,ETH Zurich,Switzerland,nonequilibrium dynamics,1999
+1239,Aisha Martin,Technical University of Munich,Germany,quantum computing,2007
+1240,Hannah Perez,University of California Berkeley,USA,nonequilibrium dynamics,2016
+1241,Ethan Martin 3,University of Copenhagen,Denmark,quantum materials,2018
+1242,Lena Clark,Princeton University,USA,statistical physics,1997
+1243,Chloe Torres,MIT,USA,machine learning for science,2017
+1244,Nina Thomas 2,University of Tokyo,Japan,materials science,2022
+1245,Mateo Hill 2,University of Copenhagen,Denmark,nonequilibrium dynamics,2014
+1246,Noah Flores 2,MIT,USA,quantum computing,2016
+1247,Aisha Flores 2,ETH Zurich,Switzerland,machine learning for science,2004
+1248,Yusuf Wilson 2,Indian Institute of Technology Bombay,India,nonequilibrium dynamics,1996
+1249,Hannah King 2,Harvard University,USA,nonequilibrium dynamics,2014
+1250,Leo King 4,Stanford University,USA,computational materials,2004
+1251,Kai Wilson 2,Indian Institute of Science,India,condensed matter theory,2019
+1252,Aisha Nguyen,University of Tokyo,Japan,statistical physics,2003
+1253,Ananya Wilson 3,Indian Institute of Science,India,quantum computing,2017
+1254,Mila Green,Peking University,China,nonequilibrium dynamics,2003
+1255,Ravi Singh,Princeton University,USA,computational materials,2021
+1256,Daniel Carter,University of Oxford,UK,quantum computing,2017
+1257,Emma Brown,Stanford University,USA,computational materials,2017
+1258,Jun Martin 2,University of Melbourne,Australia,nonequilibrium dynamics,2019
+1259,Arjun Adams 2,KTH Royal Institute of Technology,Sweden,computational materials,2010
+1260,Mila Clark,Indian Institute of Science,India,condensed matter theory,2023
+1261,Aisha Moore 3,University of Melbourne,Australia,quantum materials,1997
+1262,Sofia Torres 3,Stanford University,USA,computational materials,2007
+1263,Nora Scott 2,University of Copenhagen,Denmark,quantum materials,2007
+1264,Grace Tanaka 4,University of São Paulo,Brazil,computational materials,2010
+1265,Avery Allen,University of Copenhagen,Denmark,statistical physics,2006
+1266,Hiro Nelson,University of Tokyo,Japan,machine learning for science,2013
+1267,Ari Wright 2,University of Melbourne,Australia,nonequilibrium dynamics,1997
+1268,Noah Perez,University of British Columbia,Canada,statistical physics,2018
+1269,Camila Turner 2,Tsinghua University,China,computational materials,2001
+1270,Emma Wright,Harvard University,USA,quantum materials,2006
+1271,Lena Hernandez 2,National University of Singapore,Singapore,quantum computing,1999
+1272,Mila Smith,Sorbonne University,France,quantum computing,2018
+1273,Nina Carter,University of Toronto,Canada,nonequilibrium dynamics,2004
+1274,Sofia Carter,Sorbonne University,France,computational materials,2007
+1275,Priya Flores 3,Max Planck Institute for Solid State Research,Germany,condensed matter theory,2018
+1276,Aisha Hill 2,Delft University of Technology,Netherlands,statistical physics,2017
+1277,Hiro Johnson,Stanford University,USA,machine learning for science,2000
+1278,Maya King 2,Shanghai Jiao Tong University,China,machine learning for science,2010
+1279,Arjun Hill 2,Shanghai Jiao Tong University,China,materials science,1999
+1280,Ethan Torres 2,Seoul National University,South Korea,computational materials,2001
+1281,Lena Baker 3,University of Toronto,Canada,condensed matter theory,2007
+1282,Avery Hall,University of Copenhagen,Denmark,computational materials,2007
+1283,Chloe Adams,Technical University of Munich,Germany,quantum materials,1997
+1284,Sofia Wilson,KAIST,South Korea,computational materials,2021
+1285,Hannah Scott,Peking University,China,computational materials,2024
+1286,David King 3,MIT,USA,statistical physics,2016
+1287,Kai Nelson,Kyoto University,Japan,statistical physics,2022
+1288,Ravi Mitchell 3,Tsinghua University,China,condensed matter theory,2015
+1289,Avery Perez 2,University of Copenhagen,Denmark,machine learning for science,2017
+1290,David Singh 2,National University of Singapore,Singapore,nonequilibrium dynamics,2017
+1291,Avery Moore 2,Indian Institute of Technology Bombay,India,machine learning for science,2010
+1292,Sofia Brown 2,Seoul National University,South Korea,machine learning for science,2016
+1293,Camila Martin,KTH Royal Institute of Technology,Sweden,machine learning for science,2002
+1294,Grace Hill,Shanghai Jiao Tong University,China,materials science,1997
+1295,Maya Martin,Australian National University,Australia,nonequilibrium dynamics,2017
+1296,Mila Young 2,Caltech,USA,statistical physics,2013
+1297,Camila Hall,KAIST,South Korea,machine learning for science,1996
+1298,Nina Torres 2,Imperial College London,UK,materials science,1996
+1299,Leo Kumar 2,University of Cambridge,UK,machine learning for science,2014
+1300,Lena Carter 3,Delft University of Technology,Netherlands,condensed matter theory,2016
+1301,Avery Garcia 2,Technical University of Munich,Germany,quantum computing,2001
+1302,Daniel Johnson,University of Cambridge,UK,materials science,2015
+1303,Nora Patel,University of Barcelona,Spain,condensed matter theory,2000
+1304,Mina Allen 2,MIT,USA,materials science,2006
+1305,Sofia Patel,University of Barcelona,Spain,quantum computing,2016
+1306,Lena Roberts,Caltech,USA,computational materials,1997
+1307,Owen Young 2,University of Melbourne,Australia,condensed matter theory,1998
+1308,Grace Kumar,University of Chicago,USA,quantum computing,2001
+1309,Camila Chen 2,National University of Singapore,Singapore,nonequilibrium dynamics,2010
+1310,Elena Turner 2,MIT,USA,condensed matter theory,2020
+1311,Ravi Hall,ETH Zurich,Switzerland,quantum materials,2011
+1312,Ari Lopez 2,University of Chicago,USA,nonequilibrium dynamics,2015
+1313,Zoe Thomas 3,Indian Institute of Science,India,condensed matter theory,2000
+1314,Hiro Mitchell,Peking University,China,materials science,2012
+1315,Nina Thomas 3,Stanford University,USA,computational materials,2014
+1316,Yusuf Tanaka,Shanghai Jiao Tong University,China,materials science,2021
+1317,Yusuf Nguyen,ETH Zurich,Switzerland,computational materials,2001
+1318,Lena Hernandez 3,Indian Institute of Science,India,condensed matter theory,2012
+1319,Iris King 2,Technical University of Munich,Germany,materials science,2020
+1320,Priya Thomas 3,University of Toronto,Canada,statistical physics,1996
+1321,Hiro Wang 2,Stanford University,USA,quantum computing,2007
+1322,Luca Hill,University of Toronto,Canada,computational materials,1999
+1323,Kai Wang 2,Princeton University,USA,machine learning for science,2015
+1324,Isabella Singh 2,Technical University of Munich,Germany,materials science,2022
+1325,Isabella Clark,Princeton University,USA,computational materials,2023
+1326,Jun Flores,National University of Singapore,Singapore,nonequilibrium dynamics,2012
+1327,David Flores,KTH Royal Institute of Technology,Sweden,computational materials,2022
+1328,Grace Clark 2,University of Toronto,Canada,statistical physics,2006
+1329,Lucas Hill,University of Chicago,USA,nonequilibrium dynamics,2021
+1330,Lena Wilson,KTH Royal Institute of Technology,Sweden,materials science,2007
+1331,Mila Wilson 2,University of Copenhagen,Denmark,statistical physics,2013
+1332,Zoe Nelson 4,Shanghai Jiao Tong University,China,machine learning for science,2021
+1333,Avery Green,University of São Paulo,Brazil,quantum materials,2006
+1334,Sara Mitchell 3,Tsinghua University,China,condensed matter theory,2007
+1335,Jun Hill 3,A*STAR,Singapore,nonequilibrium dynamics,2003
+1336,Lena Martinez,Peking University,China,statistical physics,2011
+1337,Chloe Baker,University of California Berkeley,USA,computational materials,2008
+1338,Chloe Nguyen,University of Toronto,Canada,statistical physics,2015
+1339,Ari Patel,University of Melbourne,Australia,statistical physics,2023
+1340,Priya Allen 2,University of British Columbia,Canada,computational materials,2000
+1341,Grace Lopez 2,A*STAR,Singapore,quantum materials,2023
+1342,Leo Hall 3,University of Chicago,USA,materials science,2016
+1343,Hiro Scott,University of São Paulo,Brazil,machine learning for science,2009
+1344,Ari Chen 2,A*STAR,Singapore,quantum materials,2014
+1345,Wei Green 2,University of Oxford,UK,quantum materials,1996
+1346,Leo Baker,Technical University of Munich,Germany,condensed matter theory,1997
+1347,Iris Hall 2,University of California Berkeley,USA,statistical physics,2002
+1348,Mila Lopez,MIT,USA,condensed matter theory,1996
+1349,Iris Hall 3,ETH Zurich,Switzerland,computational materials,2002
+1350,Mina Green,University of Cambridge,UK,condensed matter theory,2015
+1351,Nina Smith,Indian Institute of Science,India,computational materials,2016
+1352,Mateo Hill 3,University of Oxford,UK,nonequilibrium dynamics,2012
+1353,Luca Martin 3,Princeton University,USA,statistical physics,2007
+1354,Olivia Thomas,Max Planck Institute for Solid State Research,Germany,quantum materials,2006
+1355,Yusuf Perez 2,University of Chicago,USA,quantum materials,2017
+1356,Elena Kumar 2,KAIST,South Korea,machine learning for science,2016
+1357,Mina Martinez 2,ETH Zurich,Switzerland,quantum computing,2012
+1358,Wei Lopez,Max Planck Institute for Solid State Research,Germany,quantum materials,1996
+1359,Nina Mitchell 2,Technical University of Munich,Germany,nonequilibrium dynamics,2005
+1360,Lena Hall 2,University of São Paulo,Brazil,materials science,2004
+1361,Mina Garcia,Princeton University,USA,statistical physics,1998
+1362,Grace Lopez 3,KTH Royal Institute of Technology,Sweden,computational materials,2023
+1363,Iris Nelson 3,University of Tokyo,Japan,materials science,1998
+1364,Kai Smith 2,KTH Royal Institute of Technology,Sweden,condensed matter theory,2005
+1365,Luca Roberts 3,Sorbonne University,France,nonequilibrium dynamics,2013
+1366,Olivia Thomas 2,Stanford University,USA,materials science,2001
+1367,Camila Moore 2,Imperial College London,UK,machine learning for science,2004
+1368,Daniel Tanaka 2,Shanghai Jiao Tong University,China,nonequilibrium dynamics,2017
+1369,David Wang,Seoul National University,South Korea,computational materials,2000
+1370,Zoe Nguyen,Australian National University,Australia,machine learning for science,2000
+1371,Lucas Wilson 2,Indian Institute of Science,India,materials science,2016
+1372,Sofia Smith,Tsinghua University,China,machine learning for science,1996
+1373,Ari Turner,University of Melbourne,Australia,quantum computing,2011
+1374,Maya Wright 3,CNRS Paris,France,quantum materials,2007
+1375,Hannah Roberts 2,Max Planck Institute for Solid State Research,Germany,quantum materials,2018
+1376,Nora Turner,University of Chicago,USA,quantum materials,2002
+1377,Olivia Johnson 2,Caltech,USA,condensed matter theory,2005
+1378,Owen Hernandez,University of Barcelona,Spain,statistical physics,2004
+1379,Luca Torres 2,Tsinghua University,China,condensed matter theory,2007
+1380,Sara Adams 2,Indian Institute of Technology Bombay,India,quantum materials,1997
+1381,Emma Wright 2,Shanghai Jiao Tong University,China,computational materials,2018
+1382,Leo Lopez,A*STAR,Singapore,nonequilibrium dynamics,1996
+1383,Hiro Allen,Caltech,USA,nonequilibrium dynamics,2019
+1384,Ethan Brown 2,University of British Columbia,Canada,condensed matter theory,2002
+1385,Aisha Scott 4,Stanford University,USA,machine learning for science,2008
+1386,Noah Lee,Caltech,USA,materials science,2003
+1387,Noah Johnson 2,Caltech,USA,statistical physics,2021
+1388,Daniel Mitchell,Technical University of Munich,Germany,statistical physics,2001
+1389,Olivia Kumar,University of Toronto,Canada,machine learning for science,2002
+1390,Hannah Tanaka,Technical University of Munich,Germany,materials science,2022
+1391,Isabella Martin,University of California Berkeley,USA,machine learning for science,2016
+1392,David Lopez 3,University of Copenhagen,Denmark,machine learning for science,1996
+1393,Mateo Smith 3,Delft University of Technology,Netherlands,quantum computing,1998
+1394,Yusuf Hernandez,Seoul National University,South Korea,computational materials,2020
+1395,Olivia Kim 2,Kyoto University,Japan,condensed matter theory,2015
+1396,Hiro Nguyen,Shanghai Jiao Tong University,China,materials science,2017
+1397,Grace Wright,Caltech,USA,computational materials,2015
+1398,Priya Brown 2,Kyoto University,Japan,materials science,1997
+1399,Maya Garcia 2,University of California Berkeley,USA,quantum materials,2022
+1400,Iris Kumar 2,Harvard University,USA,quantum materials,2006
+1401,Noah Green 2,KTH Royal Institute of Technology,Sweden,materials science,1998
+1402,Mina Flores 2,Australian National University,Australia,nonequilibrium dynamics,2004
+1403,Luca Johnson 3,University of Chicago,USA,quantum computing,2011
+1404,Mina Johnson 2,University of California Berkeley,USA,machine learning for science,1997
+1405,Leo Kim,Peking University,China,condensed matter theory,2001
+1406,Chloe Hall 3,University of Cambridge,UK,condensed matter theory,2021
+1407,Elena Wright,University of São Paulo,Brazil,condensed matter theory,2023
+1408,Leo Clark 2,Princeton University,USA,nonequilibrium dynamics,2012
+1409,Maya Young,MIT,USA,computational materials,2020
+1410,Isabella Nguyen,University of Oxford,UK,nonequilibrium dynamics,1999
+1411,Daniel King 4,Seoul National University,South Korea,condensed matter theory,2012
+1412,Owen Hall 2,Delft University of Technology,Netherlands,quantum computing,2024
+1413,Sara Singh 3,University of Melbourne,Australia,computational materials,2002
+1414,Isabella Moore 2,Technical University of Munich,Germany,computational materials,1997
+1415,Sara Moore,University of Chicago,USA,quantum materials,1999
+1416,Jun Kim,University of São Paulo,Brazil,computational materials,2018
+1417,Elena Thomas,Sorbonne University,France,quantum materials,2020
+1418,Nina Lopez,University of California Berkeley,USA,machine learning for science,2000
+1419,Yusuf Green,Stanford University,USA,machine learning for science,2016
+1420,Mila Chen 3,National University of Singapore,Singapore,computational materials,2019
+1421,Leo Turner,KTH Royal Institute of Technology,Sweden,nonequilibrium dynamics,2011
+1422,Leo Wilson,Tsinghua University,China,machine learning for science,2000
+1423,Grace Nguyen 2,University of Melbourne,Australia,statistical physics,2024
+1424,Mina Flores 3,A*STAR,Singapore,condensed matter theory,2021
+1425,Ravi Anderson 3,Tsinghua University,China,quantum materials,1999
+1426,Ethan Perez,University of Tokyo,Japan,machine learning for science,2012
+1427,Hannah Singh 2,Harvard University,USA,condensed matter theory,2017
+1428,Grace Nelson 2,University of Chicago,USA,machine learning for science,2009
+1429,Luca Anderson,EPFL,Switzerland,nonequilibrium dynamics,2021
+1430,Elena Green,CNRS Paris,France,condensed matter theory,2010
+1431,Ethan Smith 2,MIT,USA,statistical physics,2022
+1432,Ravi Hill,University of Copenhagen,Denmark,statistical physics,2007
+1433,Aisha Hall 2,A*STAR,Singapore,condensed matter theory,2001
+1434,Lucas Tanaka,Sorbonne University,France,condensed matter theory,2009
+1435,Chloe Hernandez 5,Indian Institute of Science,India,nonequilibrium dynamics,1997
+1436,Yuna Moore,Technical University of Munich,Germany,computational materials,2015
+1437,Olivia Baker,CNRS Paris,France,quantum materials,2001
+1438,Lena Nelson,Indian Institute of Technology Bombay,India,machine learning for science,2014
+1439,Yusuf Adams,Stanford University,USA,nonequilibrium dynamics,2020
+1440,Priya Martinez 3,University of Toronto,Canada,nonequilibrium dynamics,2003
+1441,David Baker,Stanford University,USA,machine learning for science,2019
+1442,Aisha Tanaka,Stanford University,USA,materials science,2004
+1443,Owen Allen,Shanghai Jiao Tong University,China,quantum computing,2000
+1444,Lucas Wang 2,University of Copenhagen,Denmark,quantum materials,2015
+1445,Emma Green 2,University of Chicago,USA,quantum materials,2003
+1446,Yusuf King,A*STAR,Singapore,computational materials,1999
+1447,Luca Kumar,A*STAR,Singapore,condensed matter theory,2017
+1448,Daniel Tanaka 3,University of Chicago,USA,computational materials,2009
+1449,Avery Hernandez 3,KTH Royal Institute of Technology,Sweden,computational materials,2021
+1450,Chloe Lee,ETH Zurich,Switzerland,computational materials,2013
+1451,Sofia Brown 3,Sorbonne University,France,nonequilibrium dynamics,2009
+1452,Aisha Lee 3,University of Chicago,USA,statistical physics,2022
+1453,Noah Brown 3,Indian Institute of Technology Bombay,India,quantum computing,1998
+1454,Maya Nguyen,CNRS Paris,France,quantum materials,2003
+1455,Owen Kim,MIT,USA,materials science,2007
+1456,Chloe Moore,Kyoto University,Japan,statistical physics,2009
+1457,Mateo Thomas,Peking University,China,computational materials,2013
+1458,Kai Wright 3,Max Planck Institute for Solid State Research,Germany,computational materials,2018
+1459,David Adams,Harvard University,USA,nonequilibrium dynamics,2007
+1460,Sara Mitchell 4,Indian Institute of Technology Bombay,India,machine learning for science,2001
+1461,Ari Kim,Tsinghua University,China,quantum computing,2002
+1462,Ravi Tanaka,University of Chicago,USA,computational materials,1997
+1463,Ethan Wang 3,University of British Columbia,Canada,computational materials,2016
+1464,Lena Wang 3,Caltech,USA,condensed matter theory,2013
+1465,Hiro Hall 4,Stanford University,USA,machine learning for science,2006
+1466,Jun King 2,Caltech,USA,quantum computing,2024
+1467,Hannah Carter 2,University of São Paulo,Brazil,materials science,2014
+1468,Noah Hernandez 2,University of Oxford,UK,quantum materials,2000
+1469,Nora Hill,Kyoto University,Japan,materials science,2005
+1470,Noah Wilson 2,Sorbonne University,France,nonequilibrium dynamics,2010
+1471,Iris Nelson 4,Technical University of Munich,Germany,quantum materials,2021
+1472,Isabella Wright 2,Caltech,USA,nonequilibrium dynamics,2018
+1473,Lucas Lopez 2,Indian Institute of Technology Bombay,India,quantum computing,2009
+1474,Sara King 2,University of São Paulo,Brazil,nonequilibrium dynamics,2024
+1475,Mateo Torres 3,University of Barcelona,Spain,condensed matter theory,1998
+1476,Elena Chen,University of California Berkeley,USA,nonequilibrium dynamics,2007
+1477,Zoe Nguyen 2,National University of Singapore,Singapore,quantum computing,1997
+1478,Aisha Torres 3,Sorbonne University,France,condensed matter theory,1997
+1479,Yuna Clark,Indian Institute of Technology Bombay,India,statistical physics,2000
+1480,Leo Wright,Indian Institute of Science,India,materials science,2009
+1481,Ravi Kumar 2,University of Melbourne,Australia,computational materials,2024
+1482,Mateo Kim,Technical University of Munich,Germany,machine learning for science,1996
+1483,Mateo Turner 3,University of California Berkeley,USA,machine learning for science,2016
+1484,Camila Garcia,CNRS Paris,France,machine learning for science,2013
+1485,Ari Lopez 3,CNRS Paris,France,condensed matter theory,1997
+1486,Zoe Thomas 4,National University of Singapore,Singapore,materials science,2006
+1487,Mina Johnson 3,Peking University,China,quantum computing,2015
+1488,Camila Wang 2,Caltech,USA,condensed matter theory,2000
+1489,Iris Carter,National University of Singapore,Singapore,quantum computing,1996
+1490,Ananya Roberts 4,University of Cambridge,UK,quantum materials,2002
+1491,Luca Tanaka,University of Chicago,USA,quantum computing,1996
+1492,David Mitchell 3,MIT,USA,materials science,2002
+1493,Sara Kim,EPFL,Switzerland,condensed matter theory,2017
+1494,Ari Scott,University of Copenhagen,Denmark,nonequilibrium dynamics,2015
+1495,Yusuf Patel,Technical University of Munich,Germany,quantum computing,2005
+1496,Avery Nelson 2,University of Copenhagen,Denmark,computational materials,2012
+1497,Maya Hill 2,University of São Paulo,Brazil,materials science,2016
+1498,Yusuf Garcia 3,ETH Zurich,Switzerland,machine learning for science,2017
+1499,Iris Lee 3,Peking University,China,condensed matter theory,2017
+1500,Ananya Thomas,Australian National University,Australia,computational materials,2009
+1501,Yuna Allen,A*STAR,Singapore,machine learning for science,2016
+1502,Camila Wright,Stanford University,USA,quantum computing,2015
+1503,Camila Wilson 2,University of Copenhagen,Denmark,machine learning for science,2024
+1504,Zoe Martinez,Stanford University,USA,computational materials,2014
+1505,Sara Brown,University of Copenhagen,Denmark,materials science,2019
+1506,Ari Hernandez,Caltech,USA,materials science,2017
+1507,Wei Singh,Technical University of Munich,Germany,quantum materials,2006
+1508,Maya Baker 3,University of Oxford,UK,computational materials,2005
+1509,Lucas Baker 2,Seoul National University,South Korea,quantum materials,2009
+1510,Camila Chen 3,CNRS Paris,France,nonequilibrium dynamics,2012
+1511,Maya Torres,Delft University of Technology,Netherlands,machine learning for science,2012
+1512,Wei Perez,University of British Columbia,Canada,statistical physics,2012
+1513,Maya Wang 2,Tsinghua University,China,quantum materials,2021
+1514,Owen Johnson,ETH Zurich,Switzerland,computational materials,1999
+1515,Mateo Wang 2,Sorbonne University,France,quantum materials,2018
+1516,Hiro Mitchell 2,University of Oxford,UK,statistical physics,2020
+1517,Iris Young,University of São Paulo,Brazil,statistical physics,2001
+1518,Leo Roberts 2,University of British Columbia,Canada,computational materials,1998
+1519,Priya Mitchell,University of Oxford,UK,nonequilibrium dynamics,2021
+1520,Yuna Kim,CNRS Paris,France,quantum materials,2010
+1521,Jun Smith,Harvard University,USA,condensed matter theory,2006
+1522,David Johnson 5,Tsinghua University,China,nonequilibrium dynamics,2008
+1523,Ethan King,Peking University,China,nonequilibrium dynamics,2014
+1524,Zoe Clark 2,University of California Berkeley,USA,materials science,1999
+1525,Elena Flores 2,Technical University of Munich,Germany,statistical physics,2012
+1526,Owen Wang,University of British Columbia,Canada,materials science,2020
+1527,David Kim,KAIST,South Korea,machine learning for science,2013
+1528,Zoe Torres 3,University of British Columbia,Canada,statistical physics,2000
+1529,Yuna Wang 2,Kyoto University,Japan,quantum computing,1996
+1530,Avery Moore 3,University of Oxford,UK,machine learning for science,2024
+1531,Hannah Thomas 3,A*STAR,Singapore,nonequilibrium dynamics,2022
+1532,Owen Hall 3,Tsinghua University,China,machine learning for science,2021
+1533,David Roberts 2,Tsinghua University,China,statistical physics,2013
+1534,Sofia Martin 2,Harvard University,USA,quantum materials,2024
+1535,Leo King 5,Kyoto University,Japan,statistical physics,2019
+1536,Nora Chen 2,Princeton University,USA,statistical physics,2022
+1537,Elena Anderson 4,Sorbonne University,France,machine learning for science,2012
+1538,Jun Patel,CNRS Paris,France,condensed matter theory,1999
+1539,Sofia Hall,Kyoto University,Japan,statistical physics,2013
+1540,Jun Johnson,Shanghai Jiao Tong University,China,machine learning for science,2005
+1541,Hiro Roberts 3,Shanghai Jiao Tong University,China,computational materials,2022
+1542,Sara Clark 2,KAIST,South Korea,quantum computing,2020
+1543,Sofia Clark 4,Seoul National University,South Korea,quantum materials,2021
+1544,Nora Adams,Imperial College London,UK,machine learning for science,2010
+1545,Luca Torres 3,University of California Berkeley,USA,condensed matter theory,2003
+1546,Sofia Nguyen 2,KTH Royal Institute of Technology,Sweden,statistical physics,2024
+1547,Mateo Flores,University of Toronto,Canada,nonequilibrium dynamics,1997
+1548,Olivia Wang,University of Chicago,USA,quantum computing,2001
+1549,Yusuf King 2,Caltech,USA,condensed matter theory,2007
+1550,Olivia Adams 2,Delft University of Technology,Netherlands,quantum materials,2014
+1551,David Adams 2,Kyoto University,Japan,quantum materials,2011
+1552,Isabella Carter,University of Cambridge,UK,materials science,2002
+1553,Hiro Flores 2,Kyoto University,Japan,materials science,2006
+1554,Avery Hill 2,Shanghai Jiao Tong University,China,materials science,2020
+1555,Hannah Lopez,University of British Columbia,Canada,quantum materials,2006
+1556,Owen Martinez,University of Copenhagen,Denmark,statistical physics,2010
+1557,Chloe Thomas,Australian National University,Australia,materials science,2012
+1558,Isabella Allen 2,EPFL,Switzerland,computational materials,2014
+1559,Olivia Wilson,Tsinghua University,China,quantum materials,1997
+1560,Yusuf Johnson 2,MIT,USA,quantum computing,2023
+1561,Yuna Adams 2,Max Planck Institute for Solid State Research,Germany,materials science,2017
+1562,Noah Young 3,University of Melbourne,Australia,nonequilibrium dynamics,2000
+1563,Priya Garcia 3,University of Tokyo,Japan,statistical physics,2010
+1564,Hannah Martinez,MIT,USA,quantum materials,2017
+1565,Isabella Adams 2,Australian National University,Australia,nonequilibrium dynamics,2011
+1566,Zoe King 4,University of Cambridge,UK,condensed matter theory,1997
+1567,Avery Nguyen 3,ETH Zurich,Switzerland,computational materials,2008
+1568,Luca Mitchell 2,Stanford University,USA,statistical physics,2003
+1569,Elena Young,Max Planck Institute for Solid State Research,Germany,quantum materials,2017
+1570,Camila Green 2,MIT,USA,condensed matter theory,2023
+1571,Isabella Tanaka,University of Melbourne,Australia,nonequilibrium dynamics,2002
+1572,David Singh 3,MIT,USA,machine learning for science,2007
+1573,Elena Martin,Princeton University,USA,nonequilibrium dynamics,2006
+1574,Luca Wang 2,Caltech,USA,nonequilibrium dynamics,2008
+1575,Nora Brown 3,University of British Columbia,Canada,statistical physics,2005
+1576,Grace Garcia 2,University of São Paulo,Brazil,materials science,2011
+1577,Grace Carter,ETH Zurich,Switzerland,quantum computing,2003
+1578,Yusuf Mitchell,University of Cambridge,UK,statistical physics,1996
+1579,Chloe Wang 2,Caltech,USA,quantum computing,2008
+1580,Isabella Clark 2,Seoul National University,South Korea,statistical physics,2012
+1581,Yusuf Hill 2,University of California Berkeley,USA,computational materials,2013
+1582,Mateo Wright 2,Peking University,China,quantum computing,2006
+1583,Owen Turner 2,Princeton University,USA,statistical physics,2009
+1584,Leo Flores,University of Cambridge,UK,computational materials,2008
+1585,Noah Wilson 3,MIT,USA,materials science,1997
+1586,Priya Martin,Australian National University,Australia,quantum computing,2006
+1587,Ari Patel 2,Sorbonne University,France,quantum computing,1999
+1588,Noah Nelson 4,University of Melbourne,Australia,quantum materials,2014
+1589,Noah King 4,University of Melbourne,Australia,statistical physics,1998
+1590,Lena Mitchell,Shanghai Jiao Tong University,China,materials science,2012
+1591,Hannah Young 2,Shanghai Jiao Tong University,China,nonequilibrium dynamics,2016
+1592,Zoe Hall,National University of Singapore,Singapore,machine learning for science,1998
+1593,Sofia Nguyen 3,Sorbonne University,France,nonequilibrium dynamics,2003
+1594,Chloe Thomas 2,Peking University,China,quantum materials,2010
+1595,Iris Lee 4,Stanford University,USA,condensed matter theory,2017
+1596,Arjun Chen 2,University of Barcelona,Spain,quantum computing,2021
+1597,Noah Mitchell 4,Peking University,China,nonequilibrium dynamics,2015
+1598,David Thomas 2,Harvard University,USA,nonequilibrium dynamics,2000
+1599,Yusuf Moore 4,Kyoto University,Japan,condensed matter theory,2009
+1600,Aisha Perez 2,Tsinghua University,China,quantum materials,2009
+1601,Ananya Kumar,Australian National University,Australia,machine learning for science,2000
+1602,Sofia Anderson 2,Tsinghua University,China,quantum materials,2001
+1603,Noah Adams 3,Harvard University,USA,quantum materials,2009
+1604,Avery Roberts 2,Max Planck Institute for Solid State Research,Germany,quantum materials,2002
+1605,Emma Kim,Imperial College London,UK,computational materials,2021
+1606,Aisha Perez 3,University of Melbourne,Australia,quantum materials,2010
+1607,Ananya Wright,Australian National University,Australia,computational materials,2011
+1608,Hiro Clark 3,University of Melbourne,Australia,machine learning for science,2018
+1609,Mateo Turner 4,University of Melbourne,Australia,statistical physics,2007
+1610,David Kim 2,A*STAR,Singapore,materials science,2011
+1611,Grace Tanaka 5,Delft University of Technology,Netherlands,quantum computing,2022
+1612,Iris Young 2,University of São Paulo,Brazil,machine learning for science,2007
+1613,Nora Hill 2,Seoul National University,South Korea,materials science,2018
+1614,Sara Baker,Caltech,USA,materials science,2015
+1615,Zoe Anderson 3,Imperial College London,UK,nonequilibrium dynamics,2019
+1616,Priya Martin 2,Caltech,USA,nonequilibrium dynamics,2023
+1617,Elena Allen,Tsinghua University,China,materials science,2020
+1618,Owen Mitchell 3,University of British Columbia,Canada,computational materials,2019
+1619,Zoe Young 2,Princeton University,USA,machine learning for science,2016
+1620,Hiro Johnson 2,University of Melbourne,Australia,statistical physics,2023
+1621,Nina Adams,Caltech,USA,quantum materials,2019
+1622,Arjun Kumar 3,Delft University of Technology,Netherlands,quantum computing,2006
+1623,Ananya Garcia 2,Seoul National University,South Korea,materials science,2003
+1624,Jun Allen 2,Imperial College London,UK,quantum computing,2022
+1625,Leo Hill,Princeton University,USA,nonequilibrium dynamics,2019
+1626,Ethan Johnson,Peking University,China,nonequilibrium dynamics,2007
+1627,Zoe Nelson 5,University of California Berkeley,USA,materials science,2005
+1628,Sofia Johnson,Harvard University,USA,quantum materials,2022
+1629,Mina Clark,Seoul National University,South Korea,materials science,2008
+1630,Hiro Wright 2,University of Tokyo,Japan,materials science,2011
+1631,Mateo Garcia 4,Caltech,USA,nonequilibrium dynamics,2006
+1632,Aisha Perez 4,University of Tokyo,Japan,statistical physics,2021
+1633,Jun Patel 2,EPFL,Switzerland,machine learning for science,2003
+1634,Ananya Carter,Technical University of Munich,Germany,quantum computing,2017
+1635,Chloe Smith,Sorbonne University,France,statistical physics,2016
+1636,Aisha Martin 2,Sorbonne University,France,statistical physics,2024
+1637,Grace Tanaka 6,University of Tokyo,Japan,quantum materials,1997
+1638,Elena Hernandez 4,Seoul National University,South Korea,quantum materials,2015
+1639,Chloe Perez,University of California Berkeley,USA,materials science,2001
+1640,Owen Kim 2,Indian Institute of Science,India,machine learning for science,2006
+1641,Isabella Brown,University of California Berkeley,USA,quantum computing,2012
+1642,Yusuf Smith 2,Stanford University,USA,statistical physics,2006
+1643,Wei Mitchell,EPFL,Switzerland,machine learning for science,2002
+1644,Luca Perez 2,CNRS Paris,France,quantum materials,1999
+1645,Noah Johnson 3,Caltech,USA,quantum materials,2015
+1646,Daniel Kim 3,A*STAR,Singapore,computational materials,2006
+1647,Mila Wright,Tsinghua University,China,materials science,2000
+1648,David Nelson,Peking University,China,quantum materials,2003
+1649,Maya Allen,Technical University of Munich,Germany,machine learning for science,2007
+1650,Isabella Allen 3,University of Copenhagen,Denmark,quantum materials,2017
+1651,Ethan Flores 2,Technical University of Munich,Germany,machine learning for science,2019
+1652,Sofia Scott,University of Barcelona,Spain,statistical physics,2002
+1653,Luca Adams,University of Melbourne,Australia,machine learning for science,1998
+1654,Lena Lopez 2,Max Planck Institute for Solid State Research,Germany,nonequilibrium dynamics,2002
+1655,Camila Torres 3,National University of Singapore,Singapore,quantum materials,2000
+1656,Yusuf Green 2,University of Toronto,Canada,quantum materials,2010
+1657,Luca Patel,Max Planck Institute for Solid State Research,Germany,nonequilibrium dynamics,2020
+1658,Hiro Anderson 2,CNRS Paris,France,condensed matter theory,2018
+1659,Owen Chen,Peking University,China,quantum computing,2007
+1660,Ari Johnson 2,Sorbonne University,France,quantum computing,2004
+1661,Mina Wilson 3,ETH Zurich,Switzerland,quantum materials,2020
+1662,Zoe Thomas 5,CNRS Paris,France,quantum computing,2022
+1663,Mateo Singh 3,University of Toronto,Canada,condensed matter theory,1996
+1664,Lucas Anderson,University of California Berkeley,USA,nonequilibrium dynamics,2015
+1665,Olivia Green,Tsinghua University,China,quantum materials,2002
+1666,Mila King 3,National University of Singapore,Singapore,materials science,2016
+1667,Camila Kim,University of São Paulo,Brazil,materials science,2007
+1668,Iris King 3,Australian National University,Australia,computational materials,2016
+1669,Zoe Clark 3,University of Melbourne,Australia,machine learning for science,2024
+1670,Avery Hall 2,KAIST,South Korea,quantum computing,2016
+1671,Leo Tanaka,Stanford University,USA,nonequilibrium dynamics,2008
+1672,Yuna Baker 2,MIT,USA,quantum materials,2004
+1673,Wei Anderson,MIT,USA,materials science,2014
+1674,Ravi Kumar 3,Seoul National University,South Korea,machine learning for science,2015
+1675,Mila Martin 2,Tsinghua University,China,condensed matter theory,2012
+1676,Ari Singh,University of Oxford,UK,quantum materials,1998
+1677,Isabella Johnson,Indian Institute of Technology Bombay,India,statistical physics,2003
+1678,Luca Nguyen 4,Indian Institute of Technology Bombay,India,nonequilibrium dynamics,2007
+1679,Isabella Baker 2,University of Melbourne,Australia,computational materials,2004
+1680,Ravi Perez 2,Max Planck Institute for Solid State Research,Germany,quantum materials,2003
+1681,Noah Patel,University of Oxford,UK,statistical physics,2007
+1682,Aisha Scott 5,ETH Zurich,Switzerland,condensed matter theory,2013
+1683,Ravi King 2,KTH Royal Institute of Technology,Sweden,computational materials,2003
+1684,Ari Clark,University of Tokyo,Japan,machine learning for science,2000
+1685,Mila Martinez,University of Toronto,Canada,materials science,2012
+1686,Sara Moore 2,University of Barcelona,Spain,quantum materials,1996
+1687,Aisha Tanaka 2,MIT,USA,computational materials,2024
+1688,Lucas Smith,University of Toronto,Canada,materials science,2012
+1689,Nora Wilson,University of British Columbia,Canada,statistical physics,2010
+1690,Elena Moore,Shanghai Jiao Tong University,China,machine learning for science,2004
+1691,Ari Torres 2,University of British Columbia,Canada,statistical physics,2022
+1692,Luca Young 2,Indian Institute of Technology Bombay,India,quantum computing,2012
+1693,Lena Anderson,University of Copenhagen,Denmark,statistical physics,1996
+1694,Ananya Garcia 3,Indian Institute of Science,India,machine learning for science,2013
+1695,Noah Thomas,University of Cambridge,UK,quantum materials,2012
+1696,Sara Adams 3,Princeton University,USA,computational materials,1999
+1697,Daniel Tanaka 4,University of Copenhagen,Denmark,condensed matter theory,2000
+1698,Nina Wang 2,Seoul National University,South Korea,materials science,2022
+1699,Grace Lopez 4,KAIST,South Korea,computational materials,2015
+1700,Mina Lee 3,University of Melbourne,Australia,nonequilibrium dynamics,2014
+1701,Lena Singh,MIT,USA,materials science,2007
+1702,Mateo Mitchell,Tsinghua University,China,quantum materials,1996
+1703,Chloe Allen,CNRS Paris,France,condensed matter theory,2008
+1704,Priya Kim,University of Chicago,USA,statistical physics,2020
+1705,Yusuf Hernandez 2,Technical University of Munich,Germany,nonequilibrium dynamics,2004
+1706,Maya Wang 3,A*STAR,Singapore,statistical physics,2000
+1707,Daniel Moore,University of São Paulo,Brazil,materials science,2018
+1708,Sara King 3,University of Chicago,USA,quantum materials,1996
+1709,Sara Wilson,Seoul National University,South Korea,statistical physics,2002
+1710,Aisha Wang,ETH Zurich,Switzerland,quantum computing,2010
+1711,Jun Young 3,University of Tokyo,Japan,computational materials,1996
+1712,David Johnson 6,Imperial College London,UK,computational materials,1997
+1713,Ari Martin,National University of Singapore,Singapore,quantum computing,2015
+1714,Ananya Wilson 4,University of California Berkeley,USA,quantum materials,2000
+1715,Leo Allen 4,University of Toronto,Canada,machine learning for science,2003
+1716,Ethan Hall 3,Indian Institute of Science,India,nonequilibrium dynamics,1996
+1717,Ethan Scott 4,Harvard University,USA,machine learning for science,2018
+1718,Emma Moore 2,University of Chicago,USA,quantum materials,2016
+1719,Aisha Johnson 3,University of Oxford,UK,nonequilibrium dynamics,2008
+1720,Chloe Anderson 4,University of British Columbia,Canada,computational materials,2021
+1721,Mila Carter 2,KTH Royal Institute of Technology,Sweden,nonequilibrium dynamics,2007
+1722,Ravi Garcia 3,Peking University,China,condensed matter theory,2024
+1723,Zoe Mitchell 3,KAIST,South Korea,nonequilibrium dynamics,2008
+1724,Grace Martin 2,Seoul National University,South Korea,computational materials,2011
+1725,Ethan Brown 3,Stanford University,USA,machine learning for science,2018
+1726,Isabella Roberts 3,Peking University,China,nonequilibrium dynamics,2001
+1727,Hiro Smith 3,University of British Columbia,Canada,materials science,1997
+1728,Kai Lopez 2,University of British Columbia,Canada,nonequilibrium dynamics,2018
+1729,Iris Flores 2,Harvard University,USA,statistical physics,2002
+1730,Sara Green,KTH Royal Institute of Technology,Sweden,machine learning for science,2002
+1731,Mila Wang 2,KAIST,South Korea,nonequilibrium dynamics,2021
+1732,David Baker 2,EPFL,Switzerland,machine learning for science,2022
+1733,Olivia Torres,MIT,USA,statistical physics,2023
+1734,Mila Smith 2,Princeton University,USA,quantum materials,2023
+1735,Isabella Turner 2,Stanford University,USA,materials science,2018
+1736,Avery Martinez,University of São Paulo,Brazil,machine learning for science,2007
+1737,Elena Roberts 3,EPFL,Switzerland,machine learning for science,2016
+1738,Mateo Tanaka,KAIST,South Korea,quantum computing,2014
+1739,Sofia Green,University of British Columbia,Canada,statistical physics,2009
+1740,Nora Singh 3,University of Chicago,USA,condensed matter theory,1997
+1741,Daniel Kumar 3,Delft University of Technology,Netherlands,quantum materials,2016
+1742,Emma Turner 3,University of Tokyo,Japan,computational materials,2010
+1743,Daniel Carter 2,MIT,USA,condensed matter theory,2021
+1744,Hiro Carter 3,Princeton University,USA,machine learning for science,2014
+1745,Elena Wilson 2,Sorbonne University,France,condensed matter theory,1996
+1746,Elena Singh 3,Stanford University,USA,materials science,1999
+1747,Hiro Brown 2,A*STAR,Singapore,nonequilibrium dynamics,1996
+1748,Mateo Chen 2,KAIST,South Korea,machine learning for science,2001
+1749,Olivia Smith,Tsinghua University,China,quantum materials,2017
+1750,Ethan Turner 2,A*STAR,Singapore,materials science,2015
+1751,Mateo Martinez 2,EPFL,Switzerland,materials science,2003
+1752,Sofia Hernandez,University of Tokyo,Japan,materials science,2006
+1753,Nora Wang 2,A*STAR,Singapore,condensed matter theory,2024
+1754,Emma Roberts,University of Chicago,USA,quantum computing,1997
+1755,Camila Adams 2,University of Cambridge,UK,quantum computing,2005
+1756,Mateo Perez,Tsinghua University,China,machine learning for science,2021
+1757,Kai Turner 2,Tsinghua University,China,computational materials,1997
+1758,David Nelson 2,Harvard University,USA,condensed matter theory,2013
+1759,Iris Perez,University of Tokyo,Japan,statistical physics,2015
+1760,Luca Martinez,ETH Zurich,Switzerland,quantum materials,1996
+1761,Olivia Smith 2,A*STAR,Singapore,materials science,1996
+1762,Mateo Brown 2,MIT,USA,nonequilibrium dynamics,2017
+1763,Aisha Anderson 2,ETH Zurich,Switzerland,quantum materials,1998
+1764,Emma Moore 3,Tsinghua University,China,quantum materials,2014
+1765,Camila Smith 2,Seoul National University,South Korea,condensed matter theory,2009
+1766,Emma Thomas 2,MIT,USA,machine learning for science,2016
+1767,Kai Patel,ETH Zurich,Switzerland,condensed matter theory,2020
+1768,Jun Nelson,EPFL,Switzerland,computational materials,2004
+1769,Iris King 4,Shanghai Jiao Tong University,China,machine learning for science,2000
+1770,Elena Kumar 3,Princeton University,USA,condensed matter theory,1998
+1771,Chloe Hernandez 6,University of São Paulo,Brazil,computational materials,2004
+1772,Olivia Thomas 3,Delft University of Technology,Netherlands,statistical physics,2005
+1773,Iris Turner 2,MIT,USA,quantum materials,2002
+1774,David Martin 3,University of Oxford,UK,nonequilibrium dynamics,2007
+1775,Ravi Clark 2,University of Chicago,USA,nonequilibrium dynamics,2023
+1776,Olivia Perez 2,University of Tokyo,Japan,nonequilibrium dynamics,2010
+1777,Grace Wright 2,Imperial College London,UK,computational materials,2018
+1778,Olivia Roberts,Indian Institute of Science,India,machine learning for science,2001
+1779,Camila Chen 4,University of Cambridge,UK,materials science,2006
+1780,Wei Adams,Stanford University,USA,computational materials,1998
+1781,Owen Wilson 2,University of Toronto,Canada,machine learning for science,2024
+1782,Olivia Nguyen,University of Chicago,USA,machine learning for science,2014
+1783,Nina Baker,University of Chicago,USA,quantum computing,2010
+1784,Sofia Carter 2,University of British Columbia,Canada,computational materials,2017
+1785,Luca Anderson 2,Indian Institute of Science,India,materials science,2011
+1786,Iris Wilson 2,National University of Singapore,Singapore,condensed matter theory,2001
+1787,Yusuf Martinez 2,MIT,USA,statistical physics,2021
+1788,Lena Torres,ETH Zurich,Switzerland,computational materials,2013
+1789,Arjun Tanaka 4,Tsinghua University,China,computational materials,2018
+1790,Grace Young 2,ETH Zurich,Switzerland,materials science,2007
+1791,Lucas Kim 2,Harvard University,USA,condensed matter theory,2023
+1792,Leo Johnson,MIT,USA,quantum materials,2010
+1793,Mila Johnson,University of Oxford,UK,quantum materials,2005
+1794,Elena Singh 4,KAIST,South Korea,quantum computing,2015
+1795,Olivia Young 2,University of Chicago,USA,quantum computing,2020
+1796,Elena Thomas 2,University of Tokyo,Japan,quantum computing,2003
+1797,Isabella Hill,ETH Zurich,Switzerland,machine learning for science,2013
+1798,Camila Kumar 2,University of Toronto,Canada,statistical physics,2001
+1799,Arjun Turner,University of Cambridge,UK,computational materials,2012
+1800,Ananya Mitchell 2,University of Toronto,Canada,machine learning for science,1998
